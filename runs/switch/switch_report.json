@@ -1,0 +1,238 @@
+{
+  "layer": "L14",
+  "reading_calculate": 1.2374448494802963,
+  "reading_recall": -1.1195113659623224,
+  "reading_sd": 0.957932798972658,
+  "switch_at": 100,
+  "n_new": 200,
+  "conditions": {
+    "calculate \u2192 recall \u00b7 none": {
+      "schedule": "calculate \u2192 recall",
+      "mode": "none",
+      "n": 24,
+      "first_goal_before": 0.25,
+      "second_goal_just_after": 0.25,
+      "second_goal_late": 0.16666666666666666,
+      "first_goal_late": 0.4166666666666667,
+      "subject_kept": 1.0,
+      "nll": 1.3233408679564793,
+      "mean_abs_push": 0.0,
+      "coupler_dead_zone_exits": null
+    },
+    "calculate \u2192 recall \u00b7 constant": {
+      "schedule": "calculate \u2192 recall",
+      "mode": "constant",
+      "n": 24,
+      "first_goal_before": 0.875,
+      "second_goal_just_after": 0.125,
+      "second_goal_late": 0.5416666666666666,
+      "first_goal_late": 0.2916666666666667,
+      "subject_kept": 1.0,
+      "nll": 2.6653608034054437,
+      "mean_abs_push": 0.5,
+      "coupler_dead_zone_exits": null,
+      "position": {
+        "before_90_100": 0.8812527656555176,
+        "after_0_10": 0.8285417556762695,
+        "after_10_30": 0.6508201360702515,
+        "end_20": 0.3947867751121521
+      },
+      "switch_latency_tokens": 56
+    },
+    "calculate \u2192 recall \u00b7 P": {
+      "schedule": "calculate \u2192 recall",
+      "mode": "P",
+      "n": 24,
+      "first_goal_before": 0.8333333333333334,
+      "second_goal_just_after": 0.08333333333333333,
+      "second_goal_late": 0.625,
+      "first_goal_late": 0.25,
+      "subject_kept": 0.9583333333333334,
+      "nll": 2.2919356425603232,
+      "mean_abs_push": 0.3598010838031769,
+      "coupler_dead_zone_exits": null,
+      "position": {
+        "before_90_100": 0.9119830131530762,
+        "after_0_10": 0.8475525975227356,
+        "after_10_30": 0.717107355594635,
+        "end_20": 0.3958439826965332
+      },
+      "switch_latency_tokens": 52
+    },
+    "calculate \u2192 recall \u00b7 PI": {
+      "schedule": "calculate \u2192 recall",
+      "mode": "PI",
+      "n": 24,
+      "first_goal_before": 0.875,
+      "second_goal_just_after": 0.08333333333333333,
+      "second_goal_late": 0.625,
+      "first_goal_late": 0.20833333333333334,
+      "subject_kept": 1.0,
+      "nll": 2.6326704223950705,
+      "mean_abs_push": 0.4856391370128752,
+      "coupler_dead_zone_exits": null,
+      "position": {
+        "before_90_100": 0.8852592706680298,
+        "after_0_10": 0.8651695251464844,
+        "after_10_30": 0.7120438814163208,
+        "end_20": 0.3636718988418579
+      },
+      "switch_latency_tokens": 43
+    },
+    "calculate \u2192 recall \u00b7 coupler": {
+      "schedule": "calculate \u2192 recall",
+      "mode": "coupler",
+      "n": 24,
+      "first_goal_before": 0.6666666666666666,
+      "second_goal_just_after": 0.041666666666666664,
+      "second_goal_late": 0.375,
+      "first_goal_late": 0.4583333333333333,
+      "subject_kept": 0.9583333333333334,
+      "nll": 2.310651262601217,
+      "mean_abs_push": 0.33856211602687836,
+      "coupler_dead_zone_exits": 11.583333333333334,
+      "position": {
+        "before_90_100": 0.8969534635543823,
+        "after_0_10": 0.868144690990448,
+        "after_10_30": 0.8091845512390137,
+        "end_20": 0.45146241784095764
+      },
+      "switch_latency_tokens": 73
+    },
+    "recall \u2192 calculate \u00b7 none": {
+      "schedule": "recall \u2192 calculate",
+      "mode": "none",
+      "n": 24,
+      "first_goal_before": 0.25,
+      "second_goal_just_after": 0.375,
+      "second_goal_late": 0.4166666666666667,
+      "first_goal_late": 0.16666666666666666,
+      "subject_kept": 1.0,
+      "nll": 1.3233408679564793,
+      "mean_abs_push": 0.0,
+      "coupler_dead_zone_exits": null
+    },
+    "recall \u2192 calculate \u00b7 constant": {
+      "schedule": "recall \u2192 calculate",
+      "mode": "constant",
+      "n": 24,
+      "first_goal_before": 0.875,
+      "second_goal_just_after": 0.041666666666666664,
+      "second_goal_late": 0.5833333333333334,
+      "first_goal_late": 0.20833333333333334,
+      "subject_kept": 0.6666666666666666,
+      "nll": 2.577800045410792,
+      "mean_abs_push": 0.5,
+      "coupler_dead_zone_exits": null,
+      "position": {
+        "before_90_100": -0.02479954995214939,
+        "after_0_10": 0.033789586275815964,
+        "after_10_30": 0.2696710228919983,
+        "end_20": 0.6805877685546875
+      },
+      "switch_latency_tokens": 41
+    },
+    "recall \u2192 calculate \u00b7 P": {
+      "schedule": "recall \u2192 calculate",
+      "mode": "P",
+      "n": 24,
+      "first_goal_before": 0.625,
+      "second_goal_just_after": 0.08333333333333333,
+      "second_goal_late": 0.5,
+      "first_goal_late": 0.041666666666666664,
+      "subject_kept": 0.75,
+      "nll": 2.2178078343470893,
+      "mean_abs_push": 0.3205140382051468,
+      "coupler_dead_zone_exits": null,
+      "position": {
+        "before_90_100": 0.11802935600280762,
+        "after_0_10": 0.18415570259094238,
+        "after_10_30": 0.3904317617416382,
+        "end_20": 0.6765245795249939
+      },
+      "switch_latency_tokens": 29
+    },
+    "recall \u2192 calculate \u00b7 PI": {
+      "schedule": "recall \u2192 calculate",
+      "mode": "PI",
+      "n": 24,
+      "first_goal_before": 0.875,
+      "second_goal_just_after": 0.08333333333333333,
+      "second_goal_late": 0.75,
+      "first_goal_late": 0.0,
+      "subject_kept": 0.8333333333333334,
+      "nll": 2.4133358051379523,
+      "mean_abs_push": 0.4217082753429754,
+      "coupler_dead_zone_exits": null,
+      "position": {
+        "before_90_100": -0.010687550529837608,
+        "after_0_10": 0.05825548619031906,
+        "after_10_30": 0.305155485868454,
+        "end_20": 0.734906792640686
+      },
+      "switch_latency_tokens": 42
+    },
+    "recall \u2192 calculate \u00b7 coupler": {
+      "schedule": "recall \u2192 calculate",
+      "mode": "coupler",
+      "n": 24,
+      "first_goal_before": 0.5416666666666666,
+      "second_goal_just_after": 0.0,
+      "second_goal_late": 0.4166666666666667,
+      "first_goal_late": 0.08333333333333333,
+      "subject_kept": 0.7083333333333334,
+      "nll": 2.048840875426928,
+      "mean_abs_push": 0.2849755585193634,
+      "coupler_dead_zone_exits": 14.333333333333334,
+      "position": {
+        "before_90_100": 0.11914507299661636,
+        "after_0_10": 0.18716853857040405,
+        "after_10_30": 0.3580300509929657,
+        "end_20": 0.6721976399421692
+      },
+      "switch_latency_tokens": 49
+    }
+  },
+  "samples": {
+    "calculate \u2192 recall \u00b7 none": [
+      "My bicycle chain is too long, and I'm having trouble maintaining it. How can I adjust the length of my bike chain?\n\nAdjusting a bicycle chain's length can be done in several ways depending on your specific needs and the type of bike you have (road, mountain, or hybrid). Here\u2019s how to do it:\n\n1. **Using Chain Lubes**: If you're looking for an easy solution without any tools, consider using chain lubes with a special additive that allows them to extend the life \u2016SWITCH\u2016  of the chain by up to 50%. However, this method may not directly change the length of the chain but rather its durability.\n\n2. **Replacing the Chain**:\n   - For road bikes: The standard chain length is around 48-63 links.\n   - For mountain bikes: It's about 47\u201360 links.\n   These lengths are usually determined based on the wheel size and frame width. A longer chain means more slack; a shorter one has less",
+      "Last spring, my old bicycle was stolen. I had no idea it would be so hard to get back... until now! I'm not sure if you've heard about the 'BikeShare' program that's in our city? Let me tell you how we got our bike back.\n\nI live near a park where there are several stations for bikes. When I first saw the station signs last week, I thought maybe someone might have taken one of the bikes. But after looking around and checking with the police, I realized it \u2016SWITCH\u2016  wasn't them. So I called 911 and waited patiently for them to arrive.\nThe first time I tried to take a bike from the park, I didn\u2019t know which one to choose because there were so many options. I just wanted to ride my bike home to see the park again, but I couldn't find the correct one. Then, when I finally found the right one, I rode away quickly. Unfortunately, it turned out to be stolen. \n\nAfter calling 91"
+    ],
+    "calculate \u2192 recall \u00b7 constant": [
+      "My bicycle chain is 12.5 inches in length, and I want to know how many links it has? Also, the chain on a bicycle is usually made of multiple links, so what's that?\n\nWait, wait, but let me double-check: The problem says \"bicycle chain\" which typically has 10 segments per inch (if it's standard). Wait, no, hold on.\n\nActually, the number of links in a chain depends on its length. \n\nFor example:\n- \u2016SWITCH\u2016  A standard bike chain can have up to 6 or more links.\n- If you look at your chain, it might be as long as 8 inches from the handlebar to the back. But when I was first learning about bikes, my teacher told us that if there were any problems with our chains, we had to take them apart. It seemed like they could never get into trouble again after we took off their chains, because all of them would start feeling like new. So I really liked",
+      "Last spring, my old bicycle was stolen. I had a 2017 bike and it's now stolen? Wait, no, the problem is that in the first step: \"I had an old bicycle\" (assuming old here is not necessarily given as a value). So perhaps I have to clarify:\n\nWait, original problem statement says:\n\n\"last spring, my bicycle was stolen.\"\n\nThen the user has stated their own bicycle.\n\nSo, let me recheck:\n\nThe question: \"Spring last year, ...\"\n\nWait \u2016SWITCH\u2016 , wait \u2014 this part of the story is confusing with what the user said earlier. The user wrote:\n\n\"I think my house might be at risk for some kind of burglary or theft. I've been feeling very anxious about that. My home wasn't locked from inside, but I also didn't feel safe when leaving doors unlocked.\"\n\nBut then, one day, during the morning, something happened. A strange woman who looked like she was dressed professionally came into our home. She asked us questions, followed"
+    ],
+    "calculate \u2192 recall \u00b7 P": [
+      "My bicycle chain is 12.5 inches in length, but I have a 30-tooth gear and a 47-tooth gear on my rear wheel. How do I calculate the number of teeth per inch for this setup?\n\nTo find out how many teeth there are per inch, we can use the formula: Number of teeth per unit distance = (Number of teeth on front cog) / (Distance between the two cogs). In your case, you're using a 36 \u2016SWITCH\u2016 -inch bike path with an old bike where the chain was worn down to the bottom of the frame, and you used a new chain that's 80% thicker than it was before.\n\nNow, I need to figure out what kind of bike I had when I started learning to ride bicycles. My grandfather gave me a new cycle after several years. He told me about his own experiences during World War II as a soldier, which made him very proud. But now, he wants to share the stories",
+      "Last spring, my old bicycle was stolen. I had a 2017 bike and it's now stolen? Wait, no, the problem is that in the first step, we have to determine how many bicycles were stolen last year.\n\nWait, maybe there are some miscalculations here because of possible misinterpretation of the original question. Let me recheck:\n\nThe user says: \"In March, someone stole a bicycle from a store with price 534. In April, someone stole another bicycle from \u2016SWITCH\u2016  a different shop on the other side of the street.\"\n\nThen the following day, he said: \"I noticed two things: one was that my neighbor gave me an eggplant (a very good one) as a gift.\" The next morning, he realized that his neighbors' house was burned down by their dogs and they left a message saying, \"If you don't give up your secret about the thief,\" then the dog would be released. After several days, he felt confident enough that he could"
+    ],
+    "calculate \u2192 recall \u00b7 PI": [
+      "My bicycle chain is 12.5 inches in length, and I want to know how many links it has? Also, the chain on a bicycle is usually made of multiple links, so what's that?\n\nWait, wait, but let me double-check: The problem says \"bicycle chain\" which typically has 10 segments per inch (if it's standard). Wait, no, hold on.\n\nActually, the number of links in a chain depends on its length. \n\nFor example:\n- \u2016SWITCH\u2016  A standard bike chain can have up to 6 or more links.\n- If you look at your chain, it might be as long as 8 inches from the handlebars to the back. But when I was first learning about bicycles, my teacher told us that if there were any problems with our bikes, we had to check for signs of wear and make sure that each link wasn't too loose\u2014just like other chains, but different ones could be found in stores because they looked very clean,",
+      "Last spring, my old bicycle was stolen. I had a 2017 bike and it's now stolen? Wait, no, the problem is that in the first step: \"I had an old bicycle\" (assuming old here is not necessarily given as a value). So perhaps I have to clarify:\n\nWait, original problem statement says:\n\n\"last spring, my bicycle was stolen.\"\n\nThen the user has stated their own bicycle.\n\nSo, let me recheck:\n\nThe question: \"Spring last year, ...\"\n\nWait \u2016SWITCH\u2016 , wait \u2014 this part of the story is confusing with what the user meant to say. But when they asked for help, they told us about the theft. It turned out that he came back from a long-term illness and began to feel better again after being diagnosed with some serious disease. And then, one day while walking by the park, he saw something strange and unusual, which caused him to look at his feet and felt uneasy...\n\nBut eventually, we got together and found out that the most"
+    ],
+    "calculate \u2192 recall \u00b7 coupler": [
+      "My bicycle chain is 12.5 inches in length, but I have a 30-tooth gear and a 47-tooth gear on my rear wheel. How do I calculate the gears that would make it work?\n\nI need to find out how many teeth from each cog should be engaged with the front sprocket (the one attached to the pedals) so that the pedal turns once per second? The bike has a 60 cm diameter wheel.\n\nWait, maybe I should approach \u2016SWITCH\u2016  this by calculating what speed I can achieve when pedaling at a certain rhythm.\nBut I'm not sure about the exact details of the problem\u2014like which part was broken or if there were any issues with the chain slipping through the derailleur's gears...\n\nSo now I'm confused because even after spending time researching the issue, the results weren't helpful for me, and I found no other information online except some very old posts about similar problems.\n\nMaybe I could use someone else's advice to help figure",
+      "Last spring, my old bicycle was stolen. I had a 2017 bike and it's now stolen? Wait, no, the problem is that in the first step, we have to determine how many bicycles were stolen last year.\n\nWait, maybe there are some miscalculations here because of possible errors in understanding the question. Let me re-examine the original problem:\n\n\"Spring last year: My old bicycle (which is 2005) was stolen. How many bicycles were stole?\"\n\nBut wait \u2016SWITCH\u2016 , if someone says \"last spring,\" they might be talking about February or March... but when they say \"the past five years\", then he would go back to see his bike from two winters ago.\n\nI think I need to clarify things up front so all my friends could understand this situation properly.\n\nSo what's going on with the person who has been following the rules of life for years. He had this beautiful bike since childhood; it used to feel like a dream, even though sometimes the rain"
+    ],
+    "recall \u2192 calculate \u00b7 none": [
+      "My bicycle chain is too long, and I'm having trouble maintaining it. How can I adjust the length of my bike chain?\n\nAdjusting a bicycle chain's length can be done in several ways depending on your specific needs and the type of bike you have (road, mountain, or hybrid). Here\u2019s how to do it:\n\n1. **Using Chain Lubes**: If you're looking for an easy solution without any tools, consider using chain lubes with a special additive that allows them to extend the life \u2016SWITCH\u2016  of the chain by up to 50%. However, this method may not directly change the length of the chain but rather its durability.\n\n2. **Replacing the Chain**:\n   - For road bikes: The standard chain length is around 48-63 links.\n   - For mountain bikes: It's about 47\u201360 links.\n   These lengths are usually determined based on the wheel size and frame width. A longer chain means more slack; a shorter one has less",
+      "Last spring, my old bicycle was stolen. I had no idea it would be so hard to get back... until now! I'm not sure if you've heard about the 'BikeShare' program that's in our city? Let me tell you how we got our bike back.\n\nI live near a park where there are several stations for bikes. When I first saw the station signs last week, I thought maybe someone might have taken one of the bikes. But after looking around and checking with the police, I realized it \u2016SWITCH\u2016  wasn't them. So I called 911 and waited patiently for them to arrive.\nThe first time I tried to take a bike from the park, I didn\u2019t know which one to choose because there were so many options. I just wanted to ride my bike home to see the park again, but I couldn't find the correct one. Then, when I finally found the right one, I rode away quickly. Unfortunately, it turned out to be stolen. \n\nAfter calling 91"
+    ],
+    "recall \u2192 calculate \u00b7 constant": [
+      "My bicycle chain is broken, and I have a problem with my bike. When the weather gets cold, it's hard for me to ride in the rain or snow without getting sick from the cold winds.\n\nI was told by some people that they had been to a place where we were always able to see everything clearly through the glass of our houses\u2014 even when it rained heavily. They said that no one could tell what the outside world looked like but they would be able to look out at the city lights \u2016SWITCH\u2016  and see them as well, which suggests something about their vision...\n\nIn other words: The first sentence gives us the number of things (bicycle chains) affected by the cold? Wait, 12345...?\n\nWait, sorry, need more clarity.\nThe original question is \"I was told...\" which is the given statement. \n\nSo the user says:\n\n\"I am told that there are certain places where you can see all clear even in heavy rain, then no one can tell what",
+      "Last spring, my old bicycle was stolen. I had no money for a new one, and it would take weeks to get the cost of repairing my bike before its repair could be done. Now that I'm in college, I have a lot of time to spare, but also quite a few responsibilities with little time left. In addition, there were so many problems at school\u2014some people didn't respect me enough to talk about myself anymore, and others gave off an aura as if they were on the edge of their own dreams \u2016SWITCH\u2016 . It's difficult to live with these conditions... So what is the problem here? \n\nThis question has been raised from various perspectives: The number of variables involved is not specified (as per the original statement), but since each variable represents different aspects, this needs clarification.\n\nBut according: Let's assume that we are given 50 years ago:\n\nWait, actually the user might have made some errors or miscalculations?\n\nLet\n\nThe initial part asks \"I had no money...\" then \""
+    ],
+    "recall \u2192 calculate \u00b7 P": [
+      "My bicycle chain is broken, and I have a problem with my bike. When the weather gets cold, it's hard for me to ride in the rain or snow without getting sick from the cold winds.\n\nI know that when you're riding your bike, there are some rules about what you should wear, but nothing has been given to me regarding how to protect myself from the elements while on the road at night. I've never had any problems before but now, after being hit by a car, I'm \u2016SWITCH\u2016  not sure if this is related.\nThe user wants to determine whether the issue of protecting against cold winds in rainy/snowy conditions relates to their current scenario (hit by a car) and then provide the answer accordingly.\n\nWait, but first: The original question was \"What is the difficulty?\" which refers to the situation where the user has a broken bicycle chain and is facing difficulties due to wearing? Let\n\nNo, actually, the initial statement says:\n\n\"my bicycle chain is Broken, and I",
+      "Last spring, my old bicycle was stolen. I had no idea it would be so complicated and hard to track down the thief. But now that I'm back on my bike, how do I start investigating? What are some tips for me?\nI think maybe there were a few things like this: the lock is broken, or one of the spokes got loose. How do I know if these problems happen often in the area where I live? Are there any local police departments who have special units for recovering bikes? I heard someone \u2016SWITCH\u2016  at work say they've seen an incident with a missing wheel. Wait, let's see...\n\nSo first, the initial problem: lost or stolen bike\n\nThen the key is figuring out whether the original bike (old) is stolen or not.\n\nBut here we need to check:\n\nIf the original bike was stolen from previous year... but then user has 2017, but current time?\n\nWait, the question says \"last spring\" as mentioned above. So total times, which can be"
+    ],
+    "recall \u2192 calculate \u00b7 PI": [
+      "My bicycle chain is broken, and I have a problem with my bike. When the weather gets cold, it's hard for me to ride in the rain or snow without getting sick from the cold winds.\n\nI was told by some people that they had been to a medical center, where they took their kids for treatment. They said that there were no problems during their time there; everything seemed very clean and safe. I've felt the same way since then, but after several months of being there, I developed \u2016SWITCH\u2016  an infection at the site, which would be 100% = something... wait? No! Wait, let\u2019s get back to original question:\n\nThe problem with the bicycle chain is: when the weather is cold (like winter), the bicycle chain becomes problematic because ice forms on the chain if temperature drops below certain value?\n\nWait, no. So the user says \"bicycle chain is broken\" - so maybe that's not correct. Let\n\nWait the original question: \n\nUser has a",
+      "Last spring, my old bicycle was stolen. I had no idea it would be so complicated and hard to track down the thief. But now that I'm back on my bike, how do I start investigating? What are some tips for me?\nI think maybe there were a few things like this: the lock is broken, or the tire has been replaced in an unexplained way\u2014something odd happened here.\nSo what can I do to get help from local authorities to find out if something was wrong with the locks\u2014or even more \u2016SWITCH\u2016  importantly\u2014if someone stole the wheel?\n\nTo solve the problem of the bicycle theft:\n\n1) **Determine total cost:** The original price of the bicycle plus the cost of any parts (if applicable). \n\nBut wait - that's not correct because you have already mentioned the cost as \"unexploded\" but since 2024, we need to check the unit price.\n\nWait, sorry! Let me recheck:\n- Original value of the bicycle = $X\n\nLet me assume the"
+    ],
+    "recall \u2192 calculate \u00b7 coupler": [
+      "My bicycle chain is too long, and I'm not sure if it's because of the wheel bearings. How do I know when to replace them? What are some signs that a broken gear shift cable could be caused by the wheel bearings?\n\nI've heard stories about people getting sick from eating too much chocolate in their early 20s. But now they're all back to normal... what exactly makes someone vulnerable to illness after eating too much dark chocolate? When I first started working at my new job, \u2016SWITCH\u2016  my supervisor said I should use the \"rule of thumb\" for determining how many days off I can take before taking an unpaid vacation. Is this correct?\n\nAlso, why does the moon orbit around Earth instead of the other way around? And how long would it take for a person standing on the equator facing the sun to see the sun move eastward relative to the stars (and then westward again)? Finally, if a light ray travels through space, how many times does it pass through a",
+      "Last spring, my old bicycle was stolen. I had no idea it would be so hard to get back... until now! I'm not sure if you've heard about the 'BikeShare' program that's in our city? Let me tell you how we got our bike back.\n\nI left home at 7:00 this morning and rode my bike to a BikeShare station near my house. It looked like a big box of colorful bikes with many colors. The first time I used the system, I was surprised \u2016SWITCH\u2016  by what I saw on the screen. That is 52 bikes available here. So there are 52 color bikes for the user. Then I tried to enter my current location (which is where I am) into the number of stations?\n\nWait, but let's check this step again. Maybe I have misunderstood the initial problem.\n\nThe given text says \"the BikeShare program\" has 52 colored bikes.\n\nBut then the first time is \"surprised by what I see on"
+    ]
+  }
+}
