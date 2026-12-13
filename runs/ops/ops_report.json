@@ -1,0 +1,1920 @@
+{
+  "passages": 96,
+  "repeat4_mean": 0.0,
+  "repeat4_by_operation": {
+    "calculate": 0.0,
+    "recall": 0.0,
+    "explain": 0.0,
+    "plan": 0.0
+  },
+  "layers": {
+    "L14": {
+      "operation_transfer": {
+        "fast": {
+          "cross": 0.8415178571428572,
+          "same": 0.8193824404761906
+        },
+        "slow": {
+          "cross": 0.9071800595238096,
+          "same": 0.9181547619047619
+        },
+        "mean": {
+          "cross": 0.9583333333333334,
+          "same": 0.9583333333333334
+        },
+        "words": {
+          "cross": 0.7648809523809524,
+          "same": 0.8604910714285715
+        },
+        "prompt_words": {
+          "cross": 0.5833333333333334,
+          "same": 1.0
+        },
+        "chance": 0.25,
+        "slow_confusion_cross": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.786,
+            0.125,
+            0.089
+          ],
+          [
+            0.0,
+            0.084,
+            0.899,
+            0.017
+          ],
+          [
+            0.0,
+            0.0,
+            0.056,
+            0.944
+          ]
+        ]
+      },
+      "subject_transfer": {
+        "fast": {
+          "cross": 0.26004464285714285,
+          "same": 0.3154761904761905
+        },
+        "slow": {
+          "cross": 0.3498883928571428,
+          "same": 0.5323660714285715
+        },
+        "mean": {
+          "cross": 0.4583333333333333,
+          "same": 0.625
+        },
+        "words": {
+          "cross": 0.3478422619047619,
+          "same": 0.42578125
+        },
+        "prompt_words": {
+          "cross": 0.4166666666666667,
+          "same": 0.7083333333333334
+        },
+        "chance": 0.16666666666666666,
+        "slow_confusion_cross": [
+          [
+            0.313,
+            0.21,
+            0.26,
+            0.079,
+            0.137,
+            0.001
+          ],
+          [
+            0.078,
+            0.29,
+            0.116,
+            0.0,
+            0.507,
+            0.009
+          ],
+          [
+            0.19,
+            0.183,
+            0.339,
+            0.011,
+            0.277,
+            0.0
+          ],
+          [
+            0.066,
+            0.041,
+            0.064,
+            0.219,
+            0.4,
+            0.211
+          ],
+          [
+            0.065,
+            0.023,
+            0.176,
+            0.089,
+            0.615,
+            0.031
+          ],
+          [
+            0.048,
+            0.085,
+            0.153,
+            0.036,
+            0.355,
+            0.324
+          ]
+        ]
+      },
+      "recognition": {
+        "chance": 0.020833333333333332,
+        "expected_error_share": {
+          "same_subject_and_operation": 0.02127659574468085,
+          "same_subject": 0.1276595744680851,
+          "same_operation_same_wording": 0.10638297872340426,
+          "same_operation_other_wording": 0.10638297872340426,
+          "neither": 0.6382978723404256
+        },
+        "fast": {
+          "accuracy": 0.37034970238095233,
+          "error_share": {
+            "same_subject_and_operation": 0.0706056129985229,
+            "same_subject": 0.09098966026587887,
+            "same_operation_same_wording": 0.4221565731166913,
+            "same_operation_other_wording": 0.20974889217134415,
+            "neither": 0.20649926144756278
+          },
+          "errors": 3385
+        },
+        "slow": {
+          "accuracy": 0.5522693452380952,
+          "error_share": {
+            "same_subject_and_operation": 0.05816368923971749,
+            "same_subject": 0.0901537183215621,
+            "same_operation_same_wording": 0.5006231823847113,
+            "same_operation_other_wording": 0.19027835479850436,
+            "neither": 0.1607810552555048
+          },
+          "errors": 2407
+        },
+        "words": {
+          "accuracy": 0.6400669642857143,
+          "error_share": {
+            "same_subject_and_operation": 0.13333333333333333,
+            "same_subject": 0.06873385012919897,
+            "same_operation_same_wording": 0.3974160206718346,
+            "same_operation_other_wording": 0.2434108527131783,
+            "neither": 0.15710594315245477
+          },
+          "errors": 1935
+        }
+      },
+      "slow": {
+        "k": 128,
+        "taus": {
+          "1": {
+            "train_autocorr": [
+              0.9803,
+              0.965,
+              0.946,
+              0.9346,
+              0.9223,
+              0.9197,
+              0.9033,
+              0.8955
+            ],
+            "test_autocorr": [
+              0.9721,
+              0.952,
+              0.9253,
+              0.8997,
+              0.9046,
+              0.9081,
+              0.8843,
+              0.8404
+            ],
+            "random_test_autocorr_p95": 0.46965081355184723,
+            "random_test_autocorr_median": 0.3947608993807894,
+            "top_variance_pcs_test_autocorr": [
+              0.8988,
+              0.5109,
+              0.8397,
+              0.3283,
+              0.4216,
+              0.1738,
+              0.7557,
+              0.6075
+            ]
+          },
+          "4": {
+            "train_autocorr": [
+              0.9691,
+              0.9449,
+              0.9089,
+              0.8895,
+              0.864,
+              0.8472,
+              0.8234,
+              0.801
+            ],
+            "test_autocorr": [
+              0.9543,
+              0.9145,
+              0.8668,
+              0.7931,
+              0.8145,
+              0.8149,
+              0.7174,
+              0.7514
+            ],
+            "random_test_autocorr_p95": 0.25371555412913915,
+            "random_test_autocorr_median": 0.18611421736813993,
+            "top_variance_pcs_test_autocorr": [
+              0.8226,
+              0.1374,
+              0.6975,
+              0.0208,
+              0.3633,
+              0.0386,
+              0.6172,
+              0.3083
+            ]
+          },
+          "16": {
+            "train_autocorr": [
+              0.9647,
+              0.9264,
+              0.8773,
+              0.831,
+              0.783,
+              0.7722,
+              0.718,
+              0.6955
+            ],
+            "test_autocorr": [
+              0.9224,
+              0.8702,
+              0.7707,
+              0.6183,
+              0.607,
+              0.5315,
+              0.6714,
+              0.4617
+            ],
+            "random_test_autocorr_p95": 0.1789499804203623,
+            "random_test_autocorr_median": 0.11480335914485748,
+            "top_variance_pcs_test_autocorr": [
+              0.7657,
+              0.064,
+              0.5995,
+              0.0239,
+              0.2441,
+              0.035,
+              0.4995,
+              0.2214
+            ],
+            "directions": [
+              {
+                "test_autocorr": 0.9224,
+                "eta2": {
+                  "passage": 0.8910817482815383,
+                  "subject": 0.01181890215686087,
+                  "operation": 0.7467236140981791,
+                  "template": 0.000425267789687025
+                },
+                "words_plus": [
+                  "units",
+                  "equivalent",
+                  "total",
+                  "represents",
+                  "revenue",
+                  "votes",
+                  "formula",
+                  "rate",
+                  "dollars",
+                  "number",
+                  "percentage",
+                  "components"
+                ],
+                "words_minus": [
+                  "feeling",
+                  "hardly",
+                  "myself",
+                  "almost",
+                  "suddenly",
+                  "felt",
+                  "especially",
+                  "seemed",
+                  "seriously",
+                  "worried",
+                  "memories",
+                  "badly"
+                ],
+                "top_contexts": [
+                  ":    - There are **",
+                  " based on its wheel circumference and",
+                  " by 24 thousand: ",
+                  " hour:    - There are",
+                  " bicycle based on its wheel circumference",
+                  " * 12 (since"
+                ]
+              },
+              {
+                "test_autocorr": 0.8702,
+                "eta2": {
+                  "passage": 0.8250874616403083,
+                  "subject": 0.02761069213909262,
+                  "operation": 0.5191845285038703,
+                  "template": 0.03689741221425016
+                },
+                "words_plus": [
+                  "angry",
+                  "threw",
+                  "terrible",
+                  "slowly",
+                  "seconds",
+                  "grew",
+                  "destroyed",
+                  "tears",
+                  "fought",
+                  "horrible",
+                  "suffered",
+                  "stood"
+                ],
+                "words_minus": [
+                  "requirements",
+                  "planning",
+                  "essential",
+                  "equipment",
+                  "relevant",
+                  "ensure",
+                  "resources",
+                  "organization",
+                  "aspects",
+                  "specific",
+                  "facilities",
+                  "tools"
+                ],
+                "top_contexts": [
+                  " house. She looked at me",
+                  " She looked at me with a",
+                  " asked. I said nothing.",
+                  " I finally managed to balance myself",
+                  ". He said, \"You",
+                  " tried riding, I fell off"
+                ]
+              },
+              {
+                "test_autocorr": 0.7707,
+                "eta2": {
+                  "passage": 0.7153801564197282,
+                  "subject": 0.012892153498872202,
+                  "operation": 0.5513161939434147,
+                  "template": 8.884102110596668e-05
+                },
+                "words_plus": [
+                  "tickets",
+                  "nights",
+                  "weekend",
+                  "days",
+                  "hours",
+                  "meetings",
+                  "weeks",
+                  "breakfast",
+                  "afternoon",
+                  "rooms",
+                  "morning",
+                  "tomorrow"
+                ],
+                "words_minus": [
+                  "motion",
+                  "force",
+                  "forces",
+                  "object",
+                  "relative",
+                  "influence",
+                  "released",
+                  "resulting",
+                  "causes",
+                  "resistance",
+                  "movement",
+                  "mass"
+                ],
+                "top_contexts": [
+                  " long, so that's $",
+                  " leaving home because of work! ",
+                  " by 24 thousand: ",
+                  " the number of minutes in an",
+                  " any.  Organize refreshments",
+                  " I felt a bit nervous,"
+                ]
+              },
+              {
+                "test_autocorr": 0.6183,
+                "eta2": {
+                  "passage": 0.48911507930235326,
+                  "subject": 0.12293469717935476,
+                  "operation": 0.0494012096494743,
+                  "template": 0.03027419404138612
+                },
+                "words_plus": [
+                  "bike",
+                  "chinese",
+                  "lake",
+                  "dna",
+                  "iphone",
+                  "highway",
+                  "milk",
+                  "reply",
+                  "amazon",
+                  "describe",
+                  "google",
+                  "survive"
+                ],
+                "words_minus": [
+                  "players",
+                  "player",
+                  "played",
+                  "plays",
+                  "playing",
+                  "play",
+                  "league",
+                  "teams",
+                  "champions",
+                  "rules",
+                  "games",
+                  "opposition"
+                ],
+                "top_contexts": [
+                  " someone who's not familiar with",
+                  ", how do I start with",
+                  " via bicycle. How can I",
+                  ". How can I use that",
+                  " bicycle. How can I use",
+                  " how do I start with the"
+                ]
+              },
+              {
+                "test_autocorr": 0.607,
+                "eta2": {
+                  "passage": 0.5417597942459446,
+                  "subject": 0.19048300206481197,
+                  "operation": 0.03576256828177543,
+                  "template": 0.009950856212744651
+                },
+                "words_plus": [
+                  "mystery",
+                  "ancient",
+                  "romantic",
+                  "emotional",
+                  "stress",
+                  "childhood",
+                  "marriage",
+                  "scale",
+                  "experiences",
+                  "structures",
+                  "magic",
+                  "growth"
+                ],
+                "words_minus": [
+                  "penalty",
+                  "officials",
+                  "player",
+                  "illegal",
+                  "team",
+                  "soccer",
+                  "football",
+                  "players",
+                  "coach",
+                  "goal",
+                  "defence",
+                  "stadium"
+                ],
+                "top_contexts": [
+                  ".  A standard tuning fork that",
+                  " basic recording, an analog tape",
+                  " like cookies or pastries.",
+                  " baked good, like cookies or",
+                  " are different. A major third",
+                  " people are new to audio production"
+                ]
+              },
+              {
+                "test_autocorr": 0.5315,
+                "eta2": {
+                  "passage": 0.39991476514169716,
+                  "subject": 0.05656757885495941,
+                  "operation": 0.05921783427528484,
+                  "template": 0.0006095785115768733
+                },
+                "words_plus": [
+                  "wheel",
+                  "gear",
+                  "bike",
+                  "motion",
+                  "riding",
+                  "parking",
+                  "nearby",
+                  "seat",
+                  "speed",
+                  "rolling",
+                  "seats",
+                  "cable"
+                ],
+                "words_minus": [
+                  "society",
+                  "communities",
+                  "sentence",
+                  "fail",
+                  "criticism",
+                  "academic",
+                  "philosophy",
+                  "countries",
+                  "scientific",
+                  "opinion",
+                  "belief",
+                  "nations"
+                ],
+                "top_contexts": [
+                  " we have a fixed tension and",
+                  " a string, it vibrates",
+                  " the length of the vibrating part",
+                  " If we have a fixed tension",
+                  " string, it vibrates at",
+                  " on the frequency of vibration.  "
+                ]
+              },
+              {
+                "test_autocorr": 0.6714,
+                "eta2": {
+                  "passage": 0.4970415628457225,
+                  "subject": 0.07003427679294934,
+                  "operation": 0.06144596952208682,
+                  "template": 0.0033278005675020333
+                },
+                "words_plus": [
+                  "occur",
+                  "increases",
+                  "producing",
+                  "rooms",
+                  "additional",
+                  "storage",
+                  "resulting",
+                  "remaining",
+                  "increase",
+                  "facilities",
+                  "products",
+                  "produce"
+                ],
+                "words_minus": [
+                  "mile",
+                  "someone",
+                  "brother",
+                  "myself",
+                  "hill",
+                  "confused",
+                  "guy",
+                  "honestly",
+                  "wrote",
+                  "dude",
+                  "father",
+                  "thought"
+                ],
+                "top_contexts": [
+                  " the number of minutes in an",
+                  " of minutes in an hour,",
+                  " are **60 minutes in",
+                  " number of minutes in an hour",
+                  " an hour, then hours in",
+                  " **60 minutes in an"
+                ]
+              },
+              {
+                "test_autocorr": 0.4617,
+                "eta2": {
+                  "passage": 0.40819552753813043,
+                  "subject": 0.09334581933541554,
+                  "operation": 0.0028878889877979384,
+                  "template": 0.033781133871457
+                },
+                "words_plus": [
+                  "mile",
+                  "journey",
+                  "africa",
+                  "forward",
+                  "miles",
+                  "adventure",
+                  "travel",
+                  "youtube",
+                  "captured",
+                  "direction",
+                  "riding",
+                  "goal"
+                ],
+                "words_minus": [
+                  "temperature",
+                  "heat",
+                  "sugar",
+                  "kitchen",
+                  "cook",
+                  "milk",
+                  "eggs",
+                  "alcohol",
+                  "steam",
+                  "cream",
+                  "rice",
+                  "cooking"
+                ],
+                "top_contexts": [
+                  " **60 minutes in an",
+                  ", then hours in a day",
+                  " road bike vs. mountain bike",
+                  " line, and also has a",
+                  " (e.g., road bike",
+                  " number of minutes in an hour"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "L21": {
+      "operation_transfer": {
+        "fast": {
+          "cross": 0.8623511904761904,
+          "same": 0.8402157738095237
+        },
+        "slow": {
+          "cross": 0.9289434523809524,
+          "same": 0.9244791666666666
+        },
+        "mean": {
+          "cross": 0.9583333333333334,
+          "same": 0.9375
+        },
+        "words": {
+          "cross": 0.7648809523809524,
+          "same": 0.8604910714285715
+        },
+        "prompt_words": {
+          "cross": 0.5833333333333334,
+          "same": 1.0
+        },
+        "chance": 0.25,
+        "slow_confusion_cross": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.838,
+            0.084,
+            0.078
+          ],
+          [
+            0.0,
+            0.089,
+            0.883,
+            0.028
+          ],
+          [
+            0.0,
+            0.0,
+            0.005,
+            0.995
+          ]
+        ]
+      },
+      "subject_transfer": {
+        "fast": {
+          "cross": 0.5241815476190476,
+          "same": 0.6233258928571429
+        },
+        "slow": {
+          "cross": 0.7066592261904763,
+          "same": 0.7862723214285715
+        },
+        "mean": {
+          "cross": 0.75,
+          "same": 0.875
+        },
+        "words": {
+          "cross": 0.3478422619047619,
+          "same": 0.42578125
+        },
+        "prompt_words": {
+          "cross": 0.4166666666666667,
+          "same": 0.7083333333333334
+        },
+        "chance": 0.16666666666666666,
+        "slow_confusion_cross": [
+          [
+            0.763,
+            0.163,
+            0.057,
+            0.008,
+            0.009,
+            0.0
+          ],
+          [
+            0.156,
+            0.669,
+            0.074,
+            0.0,
+            0.102,
+            0.0
+          ],
+          [
+            0.164,
+            0.088,
+            0.733,
+            0.0,
+            0.015,
+            0.0
+          ],
+          [
+            0.14,
+            0.008,
+            0.008,
+            0.634,
+            0.106,
+            0.105
+          ],
+          [
+            0.006,
+            0.059,
+            0.098,
+            0.004,
+            0.798,
+            0.035
+          ],
+          [
+            0.079,
+            0.0,
+            0.059,
+            0.015,
+            0.204,
+            0.643
+          ]
+        ]
+      },
+      "recognition": {
+        "chance": 0.020833333333333332,
+        "expected_error_share": {
+          "same_subject_and_operation": 0.02127659574468085,
+          "same_subject": 0.1276595744680851,
+          "same_operation_same_wording": 0.10638297872340426,
+          "same_operation_other_wording": 0.10638297872340426,
+          "neither": 0.6382978723404256
+        },
+        "fast": {
+          "accuracy": 0.5215773809523809,
+          "error_share": {
+            "same_subject_and_operation": 0.10692068429237947,
+            "same_subject": 0.15279937791601866,
+            "same_operation_same_wording": 0.36003110419906686,
+            "same_operation_other_wording": 0.21500777604976673,
+            "neither": 0.16524105754276827
+          },
+          "errors": 2572
+        },
+        "slow": {
+          "accuracy": 0.7005208333333334,
+          "error_share": {
+            "same_subject_and_operation": 0.11118012422360249,
+            "same_subject": 0.20434782608695654,
+            "same_operation_same_wording": 0.3987577639751553,
+            "same_operation_other_wording": 0.2062111801242236,
+            "neither": 0.07950310559006211
+          },
+          "errors": 1610
+        },
+        "words": {
+          "accuracy": 0.6400669642857143,
+          "error_share": {
+            "same_subject_and_operation": 0.13333333333333333,
+            "same_subject": 0.06873385012919897,
+            "same_operation_same_wording": 0.3974160206718346,
+            "same_operation_other_wording": 0.2434108527131783,
+            "neither": 0.15710594315245477
+          },
+          "errors": 1935
+        }
+      },
+      "slow": {
+        "k": 128,
+        "taus": {
+          "1": {
+            "train_autocorr": [
+              0.9761,
+              0.9615,
+              0.9513,
+              0.9451,
+              0.9376,
+              0.9321,
+              0.9246,
+              0.9197
+            ],
+            "test_autocorr": [
+              0.9688,
+              0.9519,
+              0.9388,
+              0.8951,
+              0.8887,
+              0.9252,
+              0.8978,
+              0.8565
+            ],
+            "random_test_autocorr_p95": 0.5041923504531548,
+            "random_test_autocorr_median": 0.4215362801839473,
+            "top_variance_pcs_test_autocorr": [
+              0.5343,
+              0.8016,
+              0.619,
+              0.0344,
+              0.3121,
+              0.6867,
+              0.4897,
+              0.6581
+            ]
+          },
+          "4": {
+            "train_autocorr": [
+              0.9611,
+              0.9289,
+              0.9164,
+              0.8987,
+              0.8897,
+              0.8615,
+              0.8544,
+              0.8484
+            ],
+            "test_autocorr": [
+              0.9423,
+              0.9046,
+              0.8727,
+              0.7668,
+              0.7906,
+              0.7725,
+              0.7777,
+              0.8066
+            ],
+            "random_test_autocorr_p95": 0.31787267489121757,
+            "random_test_autocorr_median": 0.22356051527640422,
+            "top_variance_pcs_test_autocorr": [
+              0.3193,
+              0.6013,
+              0.3623,
+              0.0093,
+              0.1278,
+              0.6061,
+              0.2777,
+              0.4721
+            ]
+          },
+          "16": {
+            "train_autocorr": [
+              0.9551,
+              0.9182,
+              0.9028,
+              0.8772,
+              0.8539,
+              0.8313,
+              0.8202,
+              0.8053
+            ],
+            "test_autocorr": [
+              0.9134,
+              0.8657,
+              0.8048,
+              0.6814,
+              0.7311,
+              0.6623,
+              0.6308,
+              0.6482
+            ],
+            "random_test_autocorr_p95": 0.2439165628760917,
+            "random_test_autocorr_median": 0.15943996085794082,
+            "top_variance_pcs_test_autocorr": [
+              0.2765,
+              0.5821,
+              0.2616,
+              0.0284,
+              0.1265,
+              0.5855,
+              0.2119,
+              0.3299
+            ],
+            "directions": [
+              {
+                "test_autocorr": 0.9134,
+                "eta2": {
+                  "passage": 0.8960096902327992,
+                  "subject": 0.015106090449409769,
+                  "operation": 0.7536168940392189,
+                  "template": 7.257790039894555e-05
+                },
+                "words_plus": [
+                  "feeling",
+                  "felt",
+                  "hardly",
+                  "suddenly",
+                  "almost",
+                  "especially",
+                  "myself",
+                  "seemed",
+                  "worried",
+                  "seriously",
+                  "injured",
+                  "barely"
+                ],
+                "words_minus": [
+                  "units",
+                  "total",
+                  "equivalent",
+                  "revenue",
+                  "represents",
+                  "votes",
+                  "formula",
+                  "rate",
+                  "dollars",
+                  "division",
+                  "number",
+                  "divided"
+                ],
+                "top_contexts": [
+                  " a very old man, and",
+                  " very old man, and he",
+                  " old man, and he had",
+                  " felt a bit nervous, but",
+                  " had a different experience: It",
+                  "Then, suddenly, something fell"
+                ]
+              },
+              {
+                "test_autocorr": 0.8657,
+                "eta2": {
+                  "passage": 0.8207441581956634,
+                  "subject": 0.040944321666634066,
+                  "operation": 0.5282900895151496,
+                  "template": 0.042428892769462226
+                },
+                "words_plus": [
+                  "angry",
+                  "threw",
+                  "seconds",
+                  "grew",
+                  "terrible",
+                  "fought",
+                  "slowly",
+                  "tears",
+                  "destroyed",
+                  "suffered",
+                  "stood",
+                  "gave"
+                ],
+                "words_minus": [
+                  "planning",
+                  "ensure",
+                  "requirements",
+                  "essential",
+                  "equipment",
+                  "location",
+                  "facilities",
+                  "relevant",
+                  "resources",
+                  "organization",
+                  "specific",
+                  "tools"
+                ],
+                "top_contexts": [
+                  "'s sick.\" And I saw",
+                  " several tries, I finally managed",
+                  " She looked at me with a",
+                  " nothing. But then I heard",
+                  "I said nothing. But then",
+                  " into the house. She looked"
+                ]
+              },
+              {
+                "test_autocorr": 0.8048,
+                "eta2": {
+                  "passage": 0.7597714504878382,
+                  "subject": 0.041297105943349614,
+                  "operation": 0.45861019322596436,
+                  "template": 0.00013172523293814405
+                },
+                "words_plus": [
+                  "motion",
+                  "force",
+                  "forces",
+                  "object",
+                  "relative",
+                  "resulting",
+                  "influence",
+                  "position",
+                  "released",
+                  "origin",
+                  "causes",
+                  "resistance"
+                ],
+                "words_minus": [
+                  "tickets",
+                  "nights",
+                  "rooms",
+                  "days",
+                  "weeks",
+                  "weekend",
+                  "meetings",
+                  "afternoon",
+                  "morning",
+                  "hours",
+                  "everyone",
+                  "week"
+                ],
+                "top_contexts": [
+                  " to create a torque which makes",
+                  " going fast enough to create a",
+                  " makes the center of mass move",
+                  " fast enough to create a torque",
+                  " on a bike, the direction",
+                  " body \u2014 instead, the motion"
+                ]
+              },
+              {
+                "test_autocorr": 0.6814,
+                "eta2": {
+                  "passage": 0.6022780090936931,
+                  "subject": 0.14253895521667262,
+                  "operation": 0.02771346706832318,
+                  "template": 0.00070630801939157
+                },
+                "words_plus": [
+                  "players",
+                  "played",
+                  "musical",
+                  "champions",
+                  "teams",
+                  "player",
+                  "plays",
+                  "playing",
+                  "music",
+                  "play",
+                  "folks",
+                  "roles"
+                ],
+                "words_minus": [
+                  "chinese",
+                  "breakfast",
+                  "doctor",
+                  "hospital",
+                  "lunch",
+                  "iphone",
+                  "china",
+                  "meanwhile",
+                  "clothes",
+                  "wife",
+                  "shopping",
+                  "eat"
+                ],
+                "top_contexts": [
+                  " mess. It has been resting",
+                  " When you first put the",
+                  " When you first put the dough",
+                  " When you first",
+                  "'t perfect, there are some",
+                  " When you"
+                ]
+              },
+              {
+                "test_autocorr": 0.7311,
+                "eta2": {
+                  "passage": 0.6846014153322268,
+                  "subject": 0.17527265055503619,
+                  "operation": 0.06445020682299396,
+                  "template": 0.037130106971712956
+                },
+                "words_plus": [
+                  "acid",
+                  "dna",
+                  "heat",
+                  "cooking",
+                  "process",
+                  "cook",
+                  "growth",
+                  "chemical",
+                  "temperature",
+                  "contain",
+                  "begin",
+                  "processes"
+                ],
+                "words_minus": [
+                  "football",
+                  "player",
+                  "players",
+                  "wheel",
+                  "motion",
+                  "corner",
+                  "ball",
+                  "played",
+                  "soccer",
+                  "stadium",
+                  "deputy",
+                  "sports"
+                ],
+                "top_contexts": [
+                  " mess. It has been resting",
+                  " When you first",
+                  " When you first put the",
+                  "2) Let the dough rest",
+                  " When you first put the dough",
+                  ". 2) Let the dough"
+                ]
+              },
+              {
+                "test_autocorr": 0.6623,
+                "eta2": {
+                  "passage": 0.6561096803011348,
+                  "subject": 0.20669993806719583,
+                  "operation": 0.0824760489548175,
+                  "template": 0.028461532636259928
+                },
+                "words_plus": [
+                  "team",
+                  "stadium",
+                  "teams",
+                  "coach",
+                  "officials",
+                  "penalty",
+                  "squad",
+                  "player",
+                  "soccer",
+                  "football",
+                  "kick",
+                  "nfl"
+                ],
+                "words_minus": [
+                  "ancient",
+                  "tradition",
+                  "mystery",
+                  "romantic",
+                  "childhood",
+                  "rich",
+                  "traditional",
+                  "western",
+                  "emotional",
+                  "son",
+                  "happiness",
+                  "beauty"
+                ],
+                "top_contexts": [
+                  " A player",
+                  " A player who",
+                  " team's player was in their",
+                  " A.  During a game",
+                  " Team A.  During a",
+                  " is on or near the opponent"
+                ]
+              },
+              {
+                "test_autocorr": 0.6308,
+                "eta2": {
+                  "passage": 0.5911285664009898,
+                  "subject": 0.18524762022086672,
+                  "operation": 0.1654013899132063,
+                  "template": 3.0907823986581806e-06
+                },
+                "words_plus": [
+                  "mile",
+                  "adventure",
+                  "roads",
+                  "map",
+                  "miles",
+                  "road",
+                  "route",
+                  "bike",
+                  "highway",
+                  "forest",
+                  "travel",
+                  "trail"
+                ],
+                "words_minus": [
+                  "bowl",
+                  "balls",
+                  "heat",
+                  "ball",
+                  "kick",
+                  "bread",
+                  "directly",
+                  "cup",
+                  "steam",
+                  "cream",
+                  "eggs",
+                  "egg"
+                ],
+                "top_contexts": [
+                  " essential items I need to bring",
+                  ", what are some essential items",
+                  " such as rest days, pacing",
+                  " to bring with me on this",
+                  " cycling trip, such as rest",
+                  " need to get out the tent"
+                ]
+              },
+              {
+                "test_autocorr": 0.6482,
+                "eta2": {
+                  "passage": 0.6268043919588179,
+                  "subject": 0.3086465847073166,
+                  "operation": 0.008161035602344182,
+                  "template": 0.0016502355798790672
+                },
+                "words_plus": [
+                  "goals",
+                  "goal",
+                  "player",
+                  "defense",
+                  "defence",
+                  "offensive",
+                  "penalty",
+                  "football",
+                  "defend",
+                  "field",
+                  "officials",
+                  "soccer"
+                ],
+                "words_minus": [
+                  "apartment",
+                  "room",
+                  "guitar",
+                  "kitchen",
+                  "temperature",
+                  "rooms",
+                  "electric",
+                  "cabinet",
+                  "pizza",
+                  "speed",
+                  "steel",
+                  "everything"
+                ],
+                "top_contexts": [
+                  " A player who is on or",
+                  " is on or near the opponent",
+                  " A player",
+                  " A player who is on",
+                  " A player who is",
+                  " team's player was in their"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "final": {
+      "operation_transfer": {
+        "fast": {
+          "cross": 0.8820684523809524,
+          "same": 0.8407738095238096
+        },
+        "slow": {
+          "cross": 0.9185267857142856,
+          "same": 0.8714657738095238
+        },
+        "mean": {
+          "cross": 0.9166666666666666,
+          "same": 0.8958333333333334
+        },
+        "words": {
+          "cross": 0.7648809523809524,
+          "same": 0.8604910714285715
+        },
+        "prompt_words": {
+          "cross": 0.5833333333333334,
+          "same": 1.0
+        },
+        "chance": 0.25,
+        "slow_confusion_cross": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.001,
+            0.819,
+            0.057,
+            0.123
+          ],
+          [
+            0.0,
+            0.053,
+            0.859,
+            0.089
+          ],
+          [
+            0.0,
+            0.0,
+            0.004,
+            0.996
+          ]
+        ]
+      },
+      "subject_transfer": {
+        "fast": {
+          "cross": 0.6257440476190476,
+          "same": 0.71875
+        },
+        "slow": {
+          "cross": 0.8087797619047619,
+          "same": 0.8402157738095237
+        },
+        "mean": {
+          "cross": 0.7916666666666666,
+          "same": 0.8541666666666666
+        },
+        "words": {
+          "cross": 0.3478422619047619,
+          "same": 0.42578125
+        },
+        "prompt_words": {
+          "cross": 0.4166666666666667,
+          "same": 0.7083333333333334
+        },
+        "chance": 0.16666666666666666,
+        "slow_confusion_cross": [
+          [
+            0.671,
+            0.154,
+            0.05,
+            0.009,
+            0.068,
+            0.048
+          ],
+          [
+            0.006,
+            0.865,
+            0.009,
+            0.0,
+            0.121,
+            0.0
+          ],
+          [
+            0.023,
+            0.041,
+            0.882,
+            0.013,
+            0.04,
+            0.0
+          ],
+          [
+            0.0,
+            0.002,
+            0.0,
+            0.829,
+            0.05,
+            0.118
+          ],
+          [
+            0.0,
+            0.019,
+            0.022,
+            0.0,
+            0.901,
+            0.058
+          ],
+          [
+            0.018,
+            0.0,
+            0.027,
+            0.0,
+            0.25,
+            0.705
+          ]
+        ]
+      },
+      "recognition": {
+        "chance": 0.020833333333333332,
+        "expected_error_share": {
+          "same_subject_and_operation": 0.02127659574468085,
+          "same_subject": 0.1276595744680851,
+          "same_operation_same_wording": 0.10638297872340426,
+          "same_operation_other_wording": 0.10638297872340426,
+          "neither": 0.6382978723404256
+        },
+        "fast": {
+          "accuracy": 0.40029761904761907,
+          "error_share": {
+            "same_subject_and_operation": 0.09956575682382134,
+            "same_subject": 0.1324441687344913,
+            "same_operation_same_wording": 0.29528535980148884,
+            "same_operation_other_wording": 0.21339950372208435,
+            "neither": 0.25930521091811415
+          },
+          "errors": 3224
+        },
+        "slow": {
+          "accuracy": 0.5887276785714285,
+          "error_share": {
+            "same_subject_and_operation": 0.1524197195838987,
+            "same_subject": 0.10176390773405698,
+            "same_operation_same_wording": 0.4120307553143374,
+            "same_operation_other_wording": 0.208955223880597,
+            "neither": 0.1248303934871099
+          },
+          "errors": 2211
+        },
+        "words": {
+          "accuracy": 0.6400669642857143,
+          "error_share": {
+            "same_subject_and_operation": 0.13333333333333333,
+            "same_subject": 0.06873385012919897,
+            "same_operation_same_wording": 0.3974160206718346,
+            "same_operation_other_wording": 0.2434108527131783,
+            "neither": 0.15710594315245477
+          },
+          "errors": 1935
+        }
+      },
+      "slow": {
+        "k": 128,
+        "taus": {
+          "1": {
+            "train_autocorr": [
+              0.9775,
+              0.9674,
+              0.9611,
+              0.9416,
+              0.9384,
+              0.9345,
+              0.9312,
+              0.93
+            ],
+            "test_autocorr": [
+              0.9681,
+              0.9553,
+              0.9414,
+              0.8866,
+              0.8936,
+              0.8963,
+              0.9256,
+              0.8673
+            ],
+            "random_test_autocorr_p95": 0.5678856991448578,
+            "random_test_autocorr_median": 0.48611191807008436,
+            "top_variance_pcs_test_autocorr": [
+              0.4064,
+              0.4282,
+              0.094,
+              0.9,
+              0.2264,
+              0.649,
+              0.327,
+              0.5555
+            ]
+          },
+          "4": {
+            "train_autocorr": [
+              0.9646,
+              0.9501,
+              0.9348,
+              0.9008,
+              0.8921,
+              0.8856,
+              0.88,
+              0.8747
+            ],
+            "test_autocorr": [
+              0.9435,
+              0.9227,
+              0.8794,
+              0.8072,
+              0.7893,
+              0.8126,
+              0.7732,
+              0.7957
+            ],
+            "random_test_autocorr_p95": 0.39146152614189483,
+            "random_test_autocorr_median": 0.3054522440997157,
+            "top_variance_pcs_test_autocorr": [
+              0.2177,
+              0.3134,
+              0.0851,
+              0.8438,
+              0.1607,
+              0.5744,
+              0.1698,
+              0.4246
+            ]
+          },
+          "16": {
+            "train_autocorr": [
+              0.9646,
+              0.9533,
+              0.9289,
+              0.8863,
+              0.872,
+              0.8674,
+              0.8548,
+              0.837
+            ],
+            "test_autocorr": [
+              0.9044,
+              0.8957,
+              0.7873,
+              0.7433,
+              0.697,
+              0.7418,
+              0.6663,
+              0.6619
+            ],
+            "random_test_autocorr_p95": 0.29912081156069653,
+            "random_test_autocorr_median": 0.22359611303454602,
+            "top_variance_pcs_test_autocorr": [
+              0.1827,
+              0.2277,
+              0.0573,
+              0.8037,
+              0.1529,
+              0.531,
+              0.1527,
+              0.3776
+            ],
+            "directions": [
+              {
+                "test_autocorr": 0.9044,
+                "eta2": {
+                  "passage": 0.8779981147836704,
+                  "subject": 0.04407122272195596,
+                  "operation": 0.6326104977626515,
+                  "template": 0.00709047164235191
+                },
+                "words_plus": [
+                  "suddenly",
+                  "hardly",
+                  "terrible",
+                  "seemed",
+                  "slowly",
+                  "pushed",
+                  "feeling",
+                  "hurt",
+                  "almost",
+                  "felt",
+                  "scared",
+                  "tears"
+                ],
+                "words_minus": [
+                  "units",
+                  "components",
+                  "revenue",
+                  "user",
+                  "includes",
+                  "equivalent",
+                  "standard",
+                  "format",
+                  "requires",
+                  "division",
+                  "provides",
+                  "distribution"
+                ],
+                "top_contexts": [
+                  ", and there were no signs",
+                  " bed, and there were no",
+                  " up in hospital bed, and",
+                  " in hospital bed, and there",
+                  " sick.\" And I saw her",
+                  " be mine. The doctor said"
+                ]
+              },
+              {
+                "test_autocorr": 0.8957,
+                "eta2": {
+                  "passage": 0.8692727814305433,
+                  "subject": 0.05239667146042285,
+                  "operation": 0.5558699830572918,
+                  "template": 0.03131472295836045
+                },
+                "words_plus": [
+                  "planning",
+                  "organization",
+                  "safety",
+                  "equipment",
+                  "essential",
+                  "organized",
+                  "cultural",
+                  "setting",
+                  "security",
+                  "personal",
+                  "especially",
+                  "checking"
+                ],
+                "words_minus": [
+                  "seconds",
+                  "dollars",
+                  "total",
+                  "percent",
+                  "pounds",
+                  "expressed",
+                  "math",
+                  "billion",
+                  "miles",
+                  "equal",
+                  "represents",
+                  "revolution"
+                ],
+                "top_contexts": [
+                  " in such a setting. Basic",
+                  "ants come to mind. Then",
+                  " come to mind. Then there",
+                  ". Then there might be medical",
+                  "I need to think about what",
+                  "Also, I need a detailed"
+                ]
+              },
+              {
+                "test_autocorr": 0.7873,
+                "eta2": {
+                  "passage": 0.7368091708427006,
+                  "subject": 0.014456856284180496,
+                  "operation": 0.417884158147142,
+                  "template": 0.014193552907041536
+                },
+                "words_plus": [
+                  "primarily",
+                  "object",
+                  "effects",
+                  "motion",
+                  "origin",
+                  "relative",
+                  "causes",
+                  "impact",
+                  "occur",
+                  "influence",
+                  "effect",
+                  "ideal"
+                ],
+                "words_minus": [
+                  "tickets",
+                  "hours",
+                  "weeks",
+                  "minutes",
+                  "nights",
+                  "yeah",
+                  "fucking",
+                  "days",
+                  "everyone",
+                  "girls",
+                  "everybody",
+                  "afternoon"
+                ],
+                "top_contexts": [
+                  " it has angular momentum",
+                  ":  1. **Inert",
+                  " angular momentum, and in the",
+                  " it applies to real-world scenarios",
+                  " have a fixed tension and mass",
+                  " you pluck a string,"
+                ]
+              },
+              {
+                "test_autocorr": 0.7433,
+                "eta2": {
+                  "passage": 0.7102893514461833,
+                  "subject": 0.3668070881114412,
+                  "operation": 0.047429465681223346,
+                  "template": 0.0005266574677858256
+                },
+                "words_plus": [
+                  "players",
+                  "player",
+                  "played",
+                  "playing",
+                  "play",
+                  "plays",
+                  "pitch",
+                  "teams",
+                  "football",
+                  "stadium",
+                  "league",
+                  "team"
+                ],
+                "words_minus": [
+                  "breakfast",
+                  "chinese",
+                  "milk",
+                  "cooking",
+                  "cook",
+                  "meal",
+                  "medicine",
+                  "bedroom",
+                  "rice",
+                  "hospital",
+                  "smell",
+                  "daily"
+                ],
+                "top_contexts": [
+                  ", and also has a foot",
+                  ", runs towards the opposing end",
+                  " line, and also has a",
+                  " a foot that touches the plane",
+                  " but stops just short of",
+                  " player was in their own half"
+                ]
+              },
+              {
+                "test_autocorr": 0.697,
+                "eta2": {
+                  "passage": 0.6705164878438076,
+                  "subject": 0.2045562683348785,
+                  "operation": 0.020244499729578907,
+                  "template": 0.019432155098943662
+                },
+                "words_plus": [
+                  "goals",
+                  "goal",
+                  "offensive",
+                  "scored",
+                  "scores",
+                  "begins",
+                  "bonus",
+                  "score",
+                  "defend",
+                  "opportunity",
+                  "minutes",
+                  "award"
+                ],
+                "words_minus": [
+                  "fixed",
+                  "wheel",
+                  "riding",
+                  "bike",
+                  "speed",
+                  "cable",
+                  "motion",
+                  "ride",
+                  "mass",
+                  "wave",
+                  "distance",
+                  "hanging"
+                ],
+                "top_contexts": [
+                  " player was in their own half",
+                  ", runs towards the opposing end",
+                  "'s player was in their own",
+                  " A player",
+                  " A player who is on",
+                  " or near the opponent's side"
+                ]
+              },
+              {
+                "test_autocorr": 0.7418,
+                "eta2": {
+                  "passage": 0.7199428255870441,
+                  "subject": 0.20677942041358777,
+                  "operation": 0.13829949204795436,
+                  "template": 0.016806544865856775
+                },
+                "words_plus": [
+                  "heat",
+                  "cook",
+                  "temperature",
+                  "cooking",
+                  "bread",
+                  "kitchen",
+                  "eggs",
+                  "steam",
+                  "sugar",
+                  "food",
+                  "chemical",
+                  "hot"
+                ],
+                "words_minus": [
+                  "mile",
+                  "player",
+                  "miles",
+                  "tracks",
+                  "route",
+                  "north",
+                  "map",
+                  "roads",
+                  "musical",
+                  "travel",
+                  "journey",
+                  "africa"
+                ],
+                "top_contexts": [
+                  " When you first put the dough",
+                  " first put the dough into the",
+                  " put the dough into the bowl",
+                  "2) Let the dough rest",
+                  " the dough rest on its own",
+                  "1) Preheat the oven"
+                ]
+              },
+              {
+                "test_autocorr": 0.6663,
+                "eta2": {
+                  "passage": 0.6424324079706959,
+                  "subject": 0.3006662283088686,
+                  "operation": 0.03836647547929421,
+                  "template": 0.011149848527517853
+                },
+                "words_plus": [
+                  "penalty",
+                  "officials",
+                  "soccer",
+                  "illegal",
+                  "football",
+                  "team",
+                  "defence",
+                  "ball",
+                  "player",
+                  "captain",
+                  "coach",
+                  "injured"
+                ],
+                "words_minus": [
+                  "musical",
+                  "music",
+                  "emotional",
+                  "songs",
+                  "listening",
+                  "romantic",
+                  "artists",
+                  "song",
+                  "scale",
+                  "mystery",
+                  "singing",
+                  "tone"
+                ],
+                "top_contexts": [
+                  " A player",
+                  " A player who is on",
+                  " touches the plane of the goal",
+                  " a foot that touches the plane",
+                  " is on or near the opponent",
+                  ", and also has a foot"
+                ]
+              },
+              {
+                "test_autocorr": 0.6619,
+                "eta2": {
+                  "passage": 0.6084686514429475,
+                  "subject": 0.04667361667177762,
+                  "operation": 0.16794137494560665,
+                  "template": 0.0015505519660174794
+                },
+                "words_plus": [
+                  "ancient",
+                  "opposite",
+                  "ball",
+                  "tradition",
+                  "directly",
+                  "innocent",
+                  "suddenly",
+                  "originally",
+                  "century",
+                  "historical",
+                  "itself",
+                  "opposition"
+                ],
+                "words_minus": [
+                  "lesson",
+                  "emergency",
+                  "gear",
+                  "recommend",
+                  "training",
+                  "monday",
+                  "rating",
+                  "sessions",
+                  "max",
+                  "exercise",
+                  "improve",
+                  "stress"
+                ],
+                "top_contexts": [
+                  " or near the opponent's side",
+                  " out why my grandmother's \"",
+                  " A player",
+                  " name, maybe it's some",
+                  " player was in their own half",
+                  " is on or near the opponent"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
