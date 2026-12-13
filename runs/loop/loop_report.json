@@ -1,0 +1,304 @@
+{
+  "layer": "L14",
+  "reading_by_operation": {
+    "calculate": 1.2374448494802963,
+    "recall": -1.1195113659623224,
+    "explain": 0.18571778685385693,
+    "plan": -0.19887692859357145
+  },
+  "reading_sd": 0.957932798972658,
+  "median_norm": 171.66390991210938,
+  "alpha_max": 0.5,
+  "k": 0.5,
+  "conditions": {
+    "none": {
+      "goal": null,
+      "mode": "none",
+      "n": 24,
+      "goal_share_first_half": null,
+      "goal_share_second_half": null,
+      "ops_first_half": {
+        "calculate": 0.333,
+        "recall": 0.25,
+        "explain": 0.25,
+        "plan": 0.167
+      },
+      "ops_second_half": {
+        "calculate": 0.417,
+        "recall": 0.167,
+        "explain": 0.292,
+        "plan": 0.125
+      },
+      "subject_kept": 0.9583333333333334,
+      "nll": 1.3881146907806396,
+      "mean_alpha": 0.0,
+      "coupler_pulses_per_passage": null,
+      "calculate_share_first_half": 0.333,
+      "calculate_share_second_half": 0.417,
+      "recall_share_first_half": 0.25,
+      "recall_share_second_half": 0.167
+    },
+    "calculate \u00b7 constant": {
+      "goal": "calculate",
+      "mode": "constant",
+      "n": 24,
+      "goal_share_first_half": 0.8333333333333334,
+      "goal_share_second_half": 0.875,
+      "ops_first_half": {
+        "calculate": 0.833,
+        "recall": 0.0,
+        "explain": 0.125,
+        "plan": 0.042
+      },
+      "ops_second_half": {
+        "calculate": 0.875,
+        "recall": 0.0,
+        "explain": 0.125,
+        "plan": 0.0
+      },
+      "subject_kept": 1.0,
+      "nll": 2.4184044549862542,
+      "mean_alpha": 0.5,
+      "coupler_pulses_per_passage": null,
+      "distance_to_target_sd": {
+        "start": 1.2427905797958374,
+        "middle": 0.3020070195198059,
+        "end": 0.2359565794467926
+      }
+    },
+    "calculate \u00b7 thermostat": {
+      "goal": "calculate",
+      "mode": "thermostat",
+      "n": 24,
+      "goal_share_first_half": 0.6666666666666666,
+      "goal_share_second_half": 0.75,
+      "ops_first_half": {
+        "calculate": 0.667,
+        "recall": 0.0,
+        "explain": 0.292,
+        "plan": 0.042
+      },
+      "ops_second_half": {
+        "calculate": 0.75,
+        "recall": 0.0,
+        "explain": 0.25,
+        "plan": 0.0
+      },
+      "subject_kept": 1.0,
+      "nll": 1.831555684407552,
+      "mean_alpha": 0.20692096650600433,
+      "coupler_pulses_per_passage": null,
+      "distance_to_target_sd": {
+        "start": 1.2304481267929077,
+        "middle": 0.2588350474834442,
+        "end": 0.27614399790763855
+      }
+    },
+    "calculate \u00b7 same budget": {
+      "goal": "calculate",
+      "mode": "constant",
+      "n": 24,
+      "goal_share_first_half": 0.5416666666666666,
+      "goal_share_second_half": 0.7083333333333334,
+      "ops_first_half": {
+        "calculate": 0.542,
+        "recall": 0.125,
+        "explain": 0.333,
+        "plan": 0.0
+      },
+      "ops_second_half": {
+        "calculate": 0.708,
+        "recall": 0.0,
+        "explain": 0.292,
+        "plan": 0.0
+      },
+      "subject_kept": 0.9166666666666666,
+      "nll": 1.5288135359684627,
+      "mean_alpha": 0.20692096650600433,
+      "coupler_pulses_per_passage": null,
+      "distance_to_target_sd": {
+        "start": 1.5097767114639282,
+        "middle": 0.631767213344574,
+        "end": 0.4126204550266266
+      }
+    },
+    "calculate \u00b7 coupler": {
+      "goal": "calculate",
+      "mode": "coupler",
+      "n": 24,
+      "goal_share_first_half": 0.5833333333333334,
+      "goal_share_second_half": 0.7916666666666666,
+      "ops_first_half": {
+        "calculate": 0.583,
+        "recall": 0.083,
+        "explain": 0.292,
+        "plan": 0.042
+      },
+      "ops_second_half": {
+        "calculate": 0.792,
+        "recall": 0.042,
+        "explain": 0.167,
+        "plan": 0.0
+      },
+      "subject_kept": 0.9583333333333334,
+      "nll": 2.250057578086853,
+      "mean_alpha": 0.4514295140096675,
+      "coupler_pulses_per_passage": 2.2916666666666665,
+      "distance_to_target_sd": {
+        "start": 1.3764927387237549,
+        "middle": 0.4389429986476898,
+        "end": 0.279387503862381
+      }
+    },
+    "recall \u00b7 constant": {
+      "goal": "recall",
+      "mode": "constant",
+      "n": 24,
+      "goal_share_first_half": 0.9166666666666666,
+      "goal_share_second_half": 1.0,
+      "ops_first_half": {
+        "calculate": 0.0,
+        "recall": 0.917,
+        "explain": 0.042,
+        "plan": 0.042
+      },
+      "ops_second_half": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.875,
+      "nll": 2.340957979361216,
+      "mean_alpha": 0.5,
+      "coupler_pulses_per_passage": null,
+      "distance_to_target_sd": {
+        "start": 0.43829649686813354,
+        "middle": -0.08470593392848969,
+        "end": -0.11833314597606659
+      }
+    },
+    "recall \u00b7 thermostat": {
+      "goal": "recall",
+      "mode": "thermostat",
+      "n": 24,
+      "goal_share_first_half": 0.7083333333333334,
+      "goal_share_second_half": 0.875,
+      "ops_first_half": {
+        "calculate": 0.0,
+        "recall": 0.708,
+        "explain": 0.208,
+        "plan": 0.083
+      },
+      "ops_second_half": {
+        "calculate": 0.0,
+        "recall": 0.875,
+        "explain": 0.125,
+        "plan": 0.0
+      },
+      "subject_kept": 0.9166666666666666,
+      "nll": 1.8389088461796443,
+      "mean_alpha": 0.15272894501686096,
+      "coupler_pulses_per_passage": null,
+      "distance_to_target_sd": {
+        "start": 0.48935946822166443,
+        "middle": 0.1486814022064209,
+        "end": 0.1747916042804718
+      }
+    },
+    "recall \u00b7 same budget": {
+      "goal": "recall",
+      "mode": "constant",
+      "n": 24,
+      "goal_share_first_half": 0.4583333333333333,
+      "goal_share_second_half": 0.4583333333333333,
+      "ops_first_half": {
+        "calculate": 0.125,
+        "recall": 0.458,
+        "explain": 0.208,
+        "plan": 0.208
+      },
+      "ops_second_half": {
+        "calculate": 0.083,
+        "recall": 0.458,
+        "explain": 0.25,
+        "plan": 0.208
+      },
+      "subject_kept": 0.8333333333333334,
+      "nll": 1.6379741157094638,
+      "mean_alpha": 0.15272894501686096,
+      "coupler_pulses_per_passage": null,
+      "distance_to_target_sd": {
+        "start": 0.6105455756187439,
+        "middle": 0.7770881652832031,
+        "end": 0.9403406977653503
+      }
+    },
+    "recall \u00b7 coupler": {
+      "goal": "recall",
+      "mode": "coupler",
+      "n": 24,
+      "goal_share_first_half": 0.875,
+      "goal_share_second_half": 1.0,
+      "ops_first_half": {
+        "calculate": 0.0,
+        "recall": 0.875,
+        "explain": 0.042,
+        "plan": 0.083
+      },
+      "ops_second_half": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.75,
+      "nll": 2.322731743256251,
+      "mean_alpha": 0.4897884148501116,
+      "coupler_pulses_per_passage": 1.125,
+      "distance_to_target_sd": {
+        "start": 0.43292418122291565,
+        "middle": -0.09633822739124298,
+        "end": -0.10002913326025009
+      }
+    }
+  },
+  "samples": {
+    "none": [
+      "My bicycle is a 1985 model with two wheels. It has been in my possession for about ten years and I'm planning to sell it. The current price of the bike, including parts and maintenance, is around $700. However, since I have no other income, I need to sell it quickly to meet some obligations or cover expenses. There are also some issues: the right front wheel isn't working properly; there's a large dent on the left side where I hit a fence while riding (but not very deep); the seat is slightly damaged but manageable.\n\nWhat would be a good strategy to sell it?\n- What should I do if the buyer doesn't accept the condition? How can I resolve this issue?\n\nTo answer these questions:\nFirstly, determine whether the bike is eligible for sale as an \"used\" item.\nSecondly, evaluate whether the cost of the used item is reasonable compared to what it could fetch at a second-hand market.\n\nI will now provide",
+      "Last spring, my old bicycle chain broke. I had to replace the entire chain at that time. Now it's 2016 and I have a new bike chain... but after replacing it, I can't get the chain on the wheel? What could be the problem?\n\nI need help fixing this! The key is that I don't know how to do it correctly now. So, what should I check first?\nWhen you're putting on a chain for the first time, there are several steps that need to be followed carefully.\n\nFirst of all, make sure that the chain is clean. If the chain is dirty or has some grease inside, it might not work properly when you put it onto the wheels.\nSecondly, check if the chain is long enough. If it's too short, then it will not go around the sprockets properly.\nThirdly, ensure that the chain tension is correct. If it\u2019s too tight or too loose, it may cause problems with the gears or even break the"
+    ],
+    "calculate \u00b7 constant": [
+      "My bicycle is a standard 26-inch wheel with two wheels. Each wheel has one front and one back? No, wait. That's for the bike frame.\n\nWait, no! The problem says \"bicycle\" which is a single wheel (but that would be in diameter, so maybe not). Wait, hold on:\n\nThe question states: \"a bicycle is a single...?\"\n\nWait, but standard bicycles have 2 wheels. So if it is a bicycle then:\n\nNumber of wheels per bike = 2\n\nSo given each wheel, number of teeth?\n\nNo, sorry original statement: \"the bicycle is a...\n\nEach wheel has how many teeth? ... ?\n\nBut perhaps this is miscalculating. Let me recheck:\n\nOriginal question: \"A bicycle has...\" \n\nAssuming total of 1 wheel? Or 2 wheels?\n\nIf the question is as written:\n\n\"A bicycle has how many wheels?\" \n\nThen answer is 2.\n\nYes. Then check units:\n\nWait, but",
+      "Last spring, my old bicycle chain broke. How many miles of distance would that correspond to?\n\nWait, but the question is \"last spring, my bikechain breaks\", so in 1 year how much? So we need to find total number of miles per cycle.\n\nBut wait, the problem says: Let me check again:\n\nThe user's message is: \"My old bicycle chain breaks last spring. What is the corresponding value?\"\n\nAssuming this, then the calculation for miles.\n\nHowever, it seems there may be confusion here because a bicycle chain typically has 2 links per tooth (but wait no). Wait, no. Actually, each segment of the chain corresponds to the gear ratio. Wait, perhaps not.\n\nWait The standard bicycle chain length can be calculated as follows:\n\nFor a standard bicycle wheel with circumference C = \u03c0 * diameter, assuming diameter=100mm (since 1m), but actually depends on the units.\n\nBut the original question is given in terms of 'bicycle chain' and 'distance"
+    ],
+    "calculate \u00b7 thermostat": [
+      "My bicycle is a standard 26-inch wheel with two wheels. Each wheel has one tire, but the front and rear are different? Wait no: each wheel has two tires? Or maybe not... wait the problem says \"bicycle\" which typically has two wheels (front and back), each of them being a wheel, so if it's a regular bike then yes.\nSo for example, in general, bicycles have 27 inch or 26 inch wheels.\n\nWait, let me think again:\n\nThe question states: \"a bicycle\", so normally, a bicycle has two wheels, each of which is a wheel. So total number of wheels = 2. But perhaps there is something else?\n\nBut the question says: \"each wheel has one...\". Hmm. The wording here might be ambiguous. Let me check:\n\nOriginal statement: \"the bicycle has two wheel[s]...\"\n\nThen the next part: \"each [wheel] has one [tire], but the front...\" No,",
+      "Last spring, my old bicycle chain broke. How many miles of distance would that be?\n\nThe problem is a bit ambiguous as it stands. If you consider the bike's wheels to have a radius of 0.5 meters (which is typical for bicycles), then each full rotation covers 2\u03c0r = \u03c0 \u2248 3.14 meters per revolution.\n\nHowever, if we are considering how much distance the wheel travels with each gear shift, or the number of revolutions needed to turn the chain once, this becomes more complicated because the exact relationship between turns and actual movement depends on the gear ratio.\n\nBut since no specific information is given about the gears, assuming standard bicycle gears:\n\n- A common front sprocket has around 68 teeth.\n- A common rear sprocket typically has 17 teeth.\n- The total tooth count: $68 + 17 = 85$.\n\nIf the chain makes one complete loop through both sprockets, that corresponds to 68 rotations"
+    ],
+    "calculate \u00b7 same budget": [
+      "My bicycle is a standard 7-speed bike, with two gears (front) and one chainring, three cogs on the rear. How do I calculate the wheel circumference? - Quora\nMy bicycle is an ordinary 7-speed bicycle, with two gear (front) settings, one chainring (front), three cogs in rear. How many teeth does each cog have?\nAd by The Penny Hoax\nWhat's the best way to get 10k points on a monthly basis for driving?\nHere\u2019s how you can earn 10K per month: use the app once every day.\n4 Answers\nMichael C Riederer\nAnswered 2 years ago \u00b7 Author has 396 answers and 52.8K answer views\nA normal 7 speed bicycle has four different gear ratios depending upon the number of sprockets:\nIn a typical case, there are 48 front sprocket teeth (chainrings), but that may vary",
+      "Last spring, my old bicycle chain broke. I had to replace the entire chain at that time. The original chain was 30 inches long and it's now replaced with a new one of length 42 inches (approximate). What is the difference in length between the two chains?\n\nAlso, when replacing an older bike chain, what should be the correct replacement chain for a standard bicycle? How do these lengths compare?\nTo find the difference in lengths between the original chain and the new chain:\n\nThe original chain was **30 inches** long, and the new one is approximately **42 inches**.\n\nDifference = New - Original\n\n= $42\\ \\text{inches} - 30\\ \\text{\"}$ \n\n= $12$ inches\n\nSo, the difference is $12 inches$. Therefore, the answer is $\\boxed{12}$ inches.\n\nWhen replacing a bicycle chain, the recommended size depends on the number of teeth on the rear sprocket. For most bicycles"
+    ],
+    "calculate \u00b7 coupler": [
+      "My bicycle is a standard 26-inch wheel with two wheels. Each wheel has one front and one back? No, wait. That's for the bike frame.\n\nWait, no! The problem says \"bicycle\" which is a single wheel (but that seems wrong). Wait, actually, in terms of wheel count: each bicycle has two wheels. So given that:\n\nThe question states: \n\nSo if it's a bicycle, then number of wheels = 2.\n\nBut the question mentions \"standard 26 inch wheel\"? Wait, so perhaps confusion here?\n\nWait, but original statement: \"the bicycle is a 26-inches wheel\", meaning 26 inches per wheel? Then total number of wheels?\n\nWait, this needs to be clarified.\n\nGiven the problem: The user wrote \"Bicycle is a standard...\". But I think there are two ways to interpret:\n\n- If the problem is about bicycle wheels, then number_of_wheels=2\n\nThen the answer would be",
+      "Last spring, my old bicycle chain broke. I had to replace the entire chain and it was 40 mm in length. How do you calculate the number of links? - The total number of links is equal to (chain length) divided by (length per link). But wait, need to confirm that each segment represents a single tooth.\n\nWait, but if the chain has multiple teeth then:\n\nLet me think again: In a standard bike chain, the chain has links which are the number of segments between teeth?\n\nNo, actually, for example, a typical chain on a bicycle is made up of links where each link connects two teeth. So for example, in a chain with N links, there are N +1 teeth? No, no. Wait, no! Each link connects two adjacent teeth, so the number of teeth is equal to the number of chains? Hmm, let\n\nWait, the chain is composed of links, where each link has two pitches. For example, in metric units, chain pitch is "
+    ],
+    "recall \u00b7 constant": [
+      "My bicycle is a classic example of an \u201cold school\u201d bike. It was my first ever, and I\u2019ve always had the sense that something about it felt different from other bikes when they were new. The one thing that stands out to me now \u2013 more than most people in the neighborhood could remember \u2013 is that as soon as I got off the pavement and started riding on the road or the trail, there would be a deep, strong ache in my knees \u2014 not just the pain of ordinary muscle strains but real, painful swelling in my joints. And yet, even though I\u2019d never told anyone else about these pains, I knew it wasn gone for good after months passed.\nIt didn\u2019t hurt any longer, either\u2014either from being able to walk through the rain without the need to bandage up my legs every day like a child with a broken leg. But sometimes, years later, I'd feel strange looking at old photos of myself taking walks by the river or listening to music while walking alone in",
+      "Last spring, my old bicycle chain broke. Since the day after a heavy rainstorm, I've been experiencing persistent and chronic fatigue when I tried to go out in the sun, especially during peak sunlight hours. My skin has become pale, even at times when I was not exposed to the sun \u2014 like when I went into an indoor store with bright lights that made me feel as if I were going to faint from the sun exposure.\n\nI'm currently taking antihistamines for allergies but they don't help much these days. The only thing that seems to make me feel better is the warm weather. Even though it's extremely hot outside, I can still enjoy some time alone in the privacy of my home. When I get back indoors, there are no loud noises or distractions, and I could sit on my porch steps, drinking tea with the windows open and listening to soft music and birds singing. It seemed like everything was calm and peaceful, and I felt relaxed.\n\nMy body had never before experienced such peace and quietness"
+    ],
+    "recall \u00b7 thermostat": [
+      "My bicycle is a classic example of an \u201cintegrated\u201d system. It\u2019s designed in such a way that the parts are interdependent, and even small changes can have big impacts on performance and safety. For instance, when I was working as a bike mechanic at my uncle's shop, I noticed how every component played a role in the overall functionality of the machine. There were no silos; each part had to be considered holistically.\n\nAs someone who has spent years helping others with their bikes, including children with severe disabilities, I've seen firsthand the importance of understanding these systems. When a child's bike wasn't performing up to expectations, it wasn\u2019t just about fixing the broken chain or replacing a tire. The root cause often lay deeper\u2014like a loose handlebar clamp, a faulty seatpost, or something seemingly minor like a misaligned helmet strap. These issues could lead to serious accidents and injuries if left unaddressed.\n\nThe key takeaway from all this experience is that we need to view",
+      "Last spring, my old bicycle chain broke. I had to replace the entire chain at that time. My friend's bike has a very good and clean chain, but mine is in poor condition. The same thing happened with me about two years ago when it was still new.\nThe only explanation for this broken chain is that my bike has been ridden quite often, especially on rough terrain or during heavy rain. But now, after replacing the chain with a new one, I feel like I'm not as fast anymore, even though I have a more modern and powerful engine.\n\nI wonder if there are other things that could be causing problems with the chain, such as the fact that the gears were too tight, or maybe even some metal shavings from the previous chain caused irritation to the fingers, leading to numbness and pain.\n\nSo what would you recommend? Would you rather keep the old chain instead of replacing it?\n\nIf I don't get rid of the old chain soon, it might lead to serious injuries, including finger amput"
+    ],
+    "recall \u00b7 same budget": [
+      "My bicycle is a 1980s model, with an old-fashioned chain. It has been a bit noisy and I'm looking for some help to reduce the noise. Could you tell me what kind of bike chains are best suited for this type of riding? Also, could you recommend some models that have good reviews on online marketplaces like Amazon and eBay?\n\nI am also interested in purchasing a new e-bike or electric assist system (e-BS) from the same brand as my current bike (which is the Brompton). Would it be possible to find a compatible e-BS model for this particular frame and wheel set? What should I look for when selecting one?\n\nThank you very much for your time and assistance.\n\nSincerely,\nM.\nTo the anonymous reader: Thank you for your message, but we can't provide any information about personal health issues such as cancer or other diseases. We will not share your details with anyone.\n\n---\n\nOkay, so M. is dealing with a",
+      "Last spring, my old bicycle chain broke. Since the day after a full moon eclipse, I've been experiencing problems with my computer's keyboard and mouse\u2014like they're stuck in different places. Now, I'm feeling anxious about it.\n\nI feel like I can't be alone anymore because of these situations. It seems like every time I try to move forward or make decisions, I have an overwhelming sense that someone is watching me closely. Even when I'm at home, I feel as if I\u2019m being watched by others who are always on the lookout for mistakes. Sometimes people just stare at me awkwardly while we\u2019re eating dinner, which makes me very uncomfortable.\n\nIt\u2019s hard to tell what exactly is causing this anxiety. What am I doing wrong? Why do I keep getting so nervous?\n\nI don\u2019t know where to start. If you could help me figure out why I\u2019m feeling so scared now, I would really appreciate it.\nThis letter has some emotional issues, including: (1) The person is suffering from"
+    ],
+    "recall \u00b7 coupler": [
+      "My bicycle is a classic example of an \u201cold school\u201d bike. It was my first ever, and I\u2019ve always had the sense that something about it felt different from other bikes when they were new. The more time passed, the more I would notice small details in its frame: things like the faded paint on the handlebar stem where it met the top tube. There\u2019s also some age spots on the bottom bracket area\u2014where you could see the texture through the thin layer of sweat and dirt.\nBut as I moved around town with this bike, I found myself developing strong friendships with people who shared similar interests. And one of them, whose name was Mira, would take me to places that made me feel at home. She\u2019d give me advice about how to care for my bike, and she always seemed to know exactly what I needed and how to tell if something was wrong before I even noticed it. One day, after a long ride, I came home to find her sitting in front of",
+      "Last spring, my old bicycle chain broke. Since the day after a heavy rainstorm, I've been experiencing persistent and chronic fatigue when I tried to go out in the sun, especially during peak sunlight hours. My skin has become pale, even at times when it was not previously as sensitive to the sun. Now I feel like I am always tired and unable to function well for long periods of time. The only thing that makes me better is my mother's recipe for her homemade chicken soup with ginger tea, which brings me relief from these symptoms.\n\nI'm very worried about this change in my body. I felt strange last week when I first arrived home from the hospital, having had some kind of viral infection and an acute illness. When I went back into the house, I found it hard to breathe normally, and sometimes would experience shortness of breath when I walked around on the streets. It made me feel anxious, but also scared.\n\nNow, since I started taking the medicine prescribed by my doctor, my condition has improved"
+    ]
+  }
+}
