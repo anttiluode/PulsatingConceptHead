@@ -4,9 +4,6 @@
 
 ![pic](pic.png)
 
-*The live scope, here on a tiny random Qwen used only to check the wiring. The words are
-meaningless; the real run is Qwen3-1.7B on the 3060.*
-
 ## Where this comes from
 
 In ecg.json two nodes probed one picture: **Image → Vector** saw the whole checkerboard, and the
