@@ -110,3 +110,27 @@ A head reads slow direction 0 after block 14 at every new token and writes back 
 Read by unsteered Qwen: goal share in the first and second half, subject kept, NLL, mean push spent, and the head's own gap to target over time.
 
 **What would count:** the thermostat keeps the goal share in the *second* half about as high as constant push, at lower NLL and lower spend, *and* beats same budget. Beating same budget is the point: it shows **when** the head pushes matters, not just how much. The coupler is exploratory; it was built to maximize variance, not to hold a target, so pulsing while holding the frame would be a bonus, not the expectation.
+
+## Frame loop result (13 December, `runs/loop/summary.md`)
+
+Aiming at recall, second half of 200 tokens: no push 17%, constant 100% (push 0.50, +0.95 nats), **thermostat 88% (push 0.15, +0.45 nats)**, same budget spread evenly 46% (push 0.15), and its gap to target *grows* (+0.61 → +0.94). When the head pushes matters, not only how much. Aiming at calculate the effect is weaker: thermostat 67%/75%, same budget 54%/71%, constant 88%; the thermostat reaches the frame faster (gap +0.26 at mid-passage vs +0.63), but late shares are close. Qwen already drifts toward word problems (42% with no push). The proportional thermostat settles about 0.2 SD short of target. The archived coupler in its ecg.json edge-of-chaos mode pulsed 1–2 times per passage but pushed near full strength, so it behaved like constant push.
+
+## Sixth step · switching the frame on command (`switch_loop.py`)
+
+```powershell
+python3.13 switch_loop.py      # GPU, ~10 min -> runs\switch\summary.md
+```
+
+200 new tokens; the goal changes after 100: calculate → recall, and recall → calculate. Pushes are two-sided along slow direction 0.
+
+| controller | push |
+|---|---|
+| none | 0 |
+| constant | full push toward the current goal, sign flips at the switch |
+| P | 0.5 × gap in reading SDs, clipped to ±0.5 |
+| PI | P plus an integral (0.02 per SD per token, reset at the switch) to close the leftover gap |
+| coupler | the archived Homeostatic Coupler in its own **regulate** mode: set point, dead zone 0.1, sigmoid correction, integral 0.01. The frame reading is expressed around its set point (1 SD = 0.25); push = 0.5 × clip(4 × (its wanted value − current value), ±1). Its saved `integral_state` (1.16, the drifting mean edge-of-chaos mode keeps) is reset to 0; nothing else changes. Its integral is not reset at the switch: the node doesn't know about goals. |
+
+Re-read by unsteered Qwen in three windows: tokens 1–100 (first goal), 101–150 (just after the switch), 151–200 (late). The head's reading is shown as position: 1 = the harvest's calculate level, 0 = its recall level. Latency = tokens after the switch until the averaged position crosses 0.5.
+
+**What would count:** PI or the coupler (a) holds the first goal before the switch about as well as constant push, (b) gets the second goal in the last 50 tokens about as well as constant push, (c) at clearly less push and lower surprise, and (d) closes the gap P leaves. Leftover first-goal share late is the cost of switching: inertia in Qwen's own frame.
