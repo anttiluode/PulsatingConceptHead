@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which story persists?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b141a;color:#ecf0ea;font:16px/1.5 system-ui}
+main{max-width:970px;margin:auto;padding:5vw 4vw}header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between}h1{font:normal clamp(30px,5vw,52px) Georgia;margin:.4em 0}
+small,footer{color:#a7bbc2}b{color:#7ee6c3}section{border-top:1px solid #35454b;padding:20px 0}
+button,select{background:#19313b;border:1px solid #566e77;color:inherit;padding:9px;border-radius:6px;font-size:15px}
+button{min-width:82px;cursor:pointer}input{flex:1;accent-color:#7ee6c3}#excerpt{height:142px;overflow:auto;white-space:pre-wrap;font:21px/1.5 Georgia}
+mark{background:#ffe897;color:#112} .lane{display:grid;grid-template-columns:104px auto minmax(94px,18%);align-items:center;margin:10px 0}
+.strip{display:flex;height:22px;gap:1px}.strip i{flex:1;min-width:0}.answer{text-align:right;font-size:14px}
+#key{display:flex;flex-wrap:wrap;gap:12px;font-size:13px}.axis{display:grid;grid-template-columns:90px auto 90px;align-items:center;font-size:14px;height:31px}
+.axis div{background:#1b303a;position:relative;height:12px}.axis i{position:absolute;height:100%}.axis div:after{content:'';position:absolute;left:50%;height:100%;border-left:1px solid white}
+.axis span:last-child{text-align:right}footer{font-size:14px}
+</style>
+<main>
+<header><b id="layer"></b><select id="stories" aria-label="Select continuation"></select></header>
+<h1>Which story persists?</h1>
+<p>Opening family &nbsp; <strong id="truth"></strong></p>
+<section><div id="excerpt"></div><div class="row"><button id="play">Play</button><input id="seek" type="range" min="0" aria-label="Position"><small id="pos"></small></div></section>
+<section><div id="lanes"></div><div id="key"></div></section>
+<section><b>Four slow contrasts</b><p><small>Each bar tilts toward one of two remembered passages. Scale is fixed within this replay.</small></p><div id="axes"></div></section>
+<footer>Each row guesses which opening produced the passage. The scanner follows one leader and checks three rivals. The four contrasts use fixed pairs instead. The first eight displayed tokens are warm-up. These labels describe prompts, not verified thoughts.</footer>
+</main>
+<script>
+const data=/*DATA*/null;
+const names=['Cities','Dog','Mountains','Library','Football','Doctor','Under bed','Diary'];
+const colors=['#67ddc6','#f5ae70','#80b8ff','#e599c4','#d4e678','#b2a1ff','#eb776e','#edd59b'];
+const el=id=>document.getElementById(id), select=el('stories'), seek=el('seek');
+let timer, row, scale, slow;
+el('layer').textContent='PULSATING CONCEPT HEAD   /   '+data.layer;
+data.rows.forEach((s,i)=>select.add(new Option(names[s.opening]+' · continuation '+(2-s.fold),i)));
+el('key').innerHTML=names.map((n,i)=>'<span style="color:'+colors[i]+'">● '+n+'</span>').join('');
+function render(){
+  const t=+seek.value;
+  el('pos').textContent=(t+1)+' / '+row.tokens.length;
+  const mark=document.createElement('mark');mark.textContent=row.tokens[t];
+  const box=el('excerpt');box.textContent=row.tokens.slice(0,t).join('');box.append(mark);box.scrollTop=box.scrollHeight;
+  el('lanes').innerHTML=[['Fast · 8',row.fast],['Slow · 4',slow],['Scanner · 4',row.scan]].map(([label,a])=>
+    '<div class="lane">'+label+'<div class="strip">'+a.map((v,j)=>'<i style="background:'+(j<=t?colors[v]:'#1b303a')+'"></i>').join('')+
+    '</div><span class="answer" style="color:'+colors[a[t]]+'">'+names[a[t]]+'</span></div>').join('');
+  el('axes').innerHTML=row.taps[t].map((x,i)=>{
+    const w=50*Math.abs(x)/scale;
+    return '<div class="axis"><span>'+names[i+4]+'</span><div><i style="background:'+colors[x>=0?i:i+4]+';left:'+(x<0?50-w:50)+'%;width:'+w+'%"></i></div><span>'+names[i]+'</span></div>';
+  }).join('');
+}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+function load(){
+  stop();row=data.rows[+select.value];seek.max=row.tokens.length-1;seek.value=Math.min(24,+seek.max);
+  el('truth').textContent=names[row.opening];el('truth').style.color=colors[row.opening];
+  scale=Math.max(.001,...row.taps.flat().map(Math.abs));slow=row.slow;render()
+}
+select.onchange=load;seek.oninput=render;el('play').onclick=()=>{
+  if(timer)return stop();if(+seek.value===+seek.max)seek.value=0;
+  el('play').textContent='Pause';timer=setInterval(()=>{seek.stepUp();render();if(+seek.value===+seek.max)stop()},170)
+};load();
+</script></html>

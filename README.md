@@ -4,6 +4,10 @@
 
 ![pic](pic.png)
 
+## Second exam · can four readings follow a story?
+
+Run `python3.13 frame_exam.py` with the existing `runs/harvest.npz`. Open `runs/frames/L21.html` to replay the scanner alongside fast and slow readings. [Protocol, controls and interpretation](FRAME.md) cover the story switch, co-activation tree and stricter test of the original loop.
+
 ## Where this comes from
 
 In ecg.json two nodes probed one picture: **Image → Vector** saw the whole checkerboard, and the
