@@ -6,7 +6,7 @@
 
 ## Third exam · what Qwen is doing versus what it is about
 
-`python3.13 harvest_ops.py` (GPU, ~15 min) writes 96 non-looping passages crossing 6 subjects × 4 operations × 2 wordings, and saves the raw residual stream. `python3.13 ops_exam.py` (CPU) asks whether Qwen carries the operation (calculate, recall, explain, plan) on a subject and wording it never saw, where its recognition errors go, and which directions in the stream stay slow without being told any labels. [Protocol and decision rules](OPS.md).
+`python3.13 harvest_ops.py` (GPU, ~15 min) writes 96 non-looping passages crossing 6 subjects × 4 operations × 2 wordings, and saves the raw residual stream. `python3.13 ops_exam.py` (CPU) asks whether Qwen carries the operation (calculate, recall, explain, plan) on a subject and wording it never saw, where its recognition errors go, and which directions in the stream stay slow without being told any labels. [Protocol, results and decision rules](OPS.md). Result: the three slowest unlabeled directions are the four operations. `python3.13 steer.py` (GPU, ~10 min) writes them back while Qwen writes from a plain opening.
 
 ## Second exam · can four readings follow a story?
 

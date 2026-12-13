@@ -57,8 +57,24 @@ These are 96 passages from 48 openings written by me, one model and one checkpoi
 
 On `tiny.py` the exam runs end to end and gives the expected null: cross-template operation at or below chance, same-template high, all recognition errors on *same operation, same wording*, and slow directions no slower than the top PCs. The random model's states mostly remember the prompt, which is exactly the confound the cross-template split is there to catch.
 
-## Next, if something survives
+## Result (13 December, `runs/ops/summary.md`)
 
-Take the best operation direction (or slow direction) and add it to the residual during generation from a neutral, subject-only opening, at matched norm against a random direction and the other operations. Does a bicycle passage start calculating? That is the first test of something worth wiring into a head that writes back.
+- **The three slowest unlabeled directions are the operations.** At block 21, lag 16: test autocorrelation 0.91 / 0.87 / 0.80 against a random p95 of 0.24. Operation explains 75 / 53 / 46% of their variance, template wording 0–4%. Read as words: *feeling, suddenly* ↔ *units, total*; *angry, threw* ↔ *planning, ensure*; *motion, force* ↔ *tickets, nights*. Subject directions come next.
+- **Operation on an unseen subject and wording:** slow state 93%, passage mean 96%, generated words 77%, prompt words 58% (chance 25%).
+- **Subject on an unseen operation:** 35% at block 14, 71% at block 21, 81% final; words 35%. Operation settles earlier in depth than subject.
+- **Recognition errors** land on same operation / other wording about 20% (random 10.6%), but word matching does too (24%); the largest error share is same wording (40%).
+- The slow directions are nearly constant within a passage (passage η² ≈ 0.9). Held or inherited from the opening? Only an intervention tells.
+
+## Fourth step · steering (`steer.py`)
+
+```powershell
+python3.13 steer.py            # GPU, ~10 min -> runs\steer\summary.md
+```
+
+Qwen writes from 12 plain openings ("My bicycle", "In the kitchen", two per subject, two seeds) while a unit direction × alpha × the median residual norm is added after block 14 at every position. Directions come from the harvest only: the three slow directions (both signs), the four operation means minus the grand mean, three random directions, and no push. Alpha 0.5 and 1.0.
+
+The text is re-read by **unsteered** Qwen. Readers trained on the harvest give the operation and subject it looks like; also the share of digit tokens, a word-only operation reader, and unsteered NLL (what the push costs).
+
+**What would count:** a slow direction moves the state reader *and* the word reader toward the operation its side favoured in the harvest, clearly beyond the random directions at the same alpha, while the subject is kept and NLL rises less than under random pushes. If `op:` means steer and slow directions don't, the slow directions were echoes, not handles. Function and task vectors already steer tasks in other work; what's new here is finding the handle by persistence alone.
 
 Tests: `python3.13 -m pytest -q test_ops.py` (synthetic planted-operation fixture plus a tiny-model run; says nothing about real Qwen).
