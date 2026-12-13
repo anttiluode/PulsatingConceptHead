@@ -1,12 +1,18 @@
 # PulsatingConceptHead
 
+**[Read the paper · Can temporal persistence identify steering directions in Qwen3-1.7B?](PAPER.md)**  
+Exploratory research note · 13 December 2026
+
+We ranked residual features by how well they persisted across 16 tokens, without giving the estimator operation labels. Adding opposite signs of the leading block-14 pattern shifted short continuations toward calculation (29% → 75%) or recollection (17% → 88%), as classified by an unsteered reader. The paper covers the controls, the cost of steering and a proposed test of whether token order matters.
+
+
 **A lockpick over Qwen's residual stream, with the original ecg.json loop listening.**
 
 ![pic](pic.png)
 
 ## Third exam · what Qwen is doing versus what it is about
 
-`python3.13 harvest_ops.py` (GPU, ~15 min) writes 96 non-looping passages crossing 6 subjects × 4 operations × 2 wordings, and saves the raw residual stream. `python3.13 ops_exam.py` (CPU) asks whether Qwen carries the operation (calculate, recall, explain, plan) on a subject and wording it never saw, where its recognition errors go, and which directions in the stream stay slow without being told any labels. [Protocol, results and decision rules](OPS.md). Result: the three slowest unlabeled directions are the four operations. `python3.13 steer.py` (GPU, ~10 min) writes them back while Qwen writes from a plain opening.
+`python3.13 harvest_ops.py` (GPU, ~15 min) writes 96 non-looping passages crossing 6 subjects × 4 operations × 2 wordings, and saves the raw residual stream. `python3.13 ops_exam.py` (CPU) asks whether Qwen carries the operation (calculate, recall, explain, plan) on a subject and wording it never saw, where its recognition errors go, and which directions in the stream stay slow without being told any labels. [Protocol, results and decision rules](OPS.md). The three leading block-21 features were strongly associated with the four writing conditions. `python3.13 steer.py` (GPU, ~10 min) tests patterns fitted separately at block 14 on plain openings.
 
 ## Second exam · can four readings follow a story?
 
@@ -81,7 +87,7 @@ by reading all ~3000 words. That is what the head tries to find with a few dozen
 
 The head's settings (θ = 1, margin 0.25, keep 0.5, box blur) were fixed before any real-Qwen run.
 
-## What is known so far (synthetic and random only)
+## Early tests on synthetic data and a random model
 
 - **Synthetic bank, 2048 words in themes and topics, a planted word plus noise:** the lockpick
   finds the strongest word 76% of the time in about 25 reads. Greedy descent gets 69%;
@@ -95,7 +101,7 @@ The head's settings (θ = 1, margin 0.25, keep 0.5, box blur) were fixed before 
   entropy at about +0.2 to +0.3. Only a clearly larger value on Qwen means the pulse is
   reading Qwen's certainty and not something generic, such as the state's size.
 
-Nothing here has touched the real Qwen yet.
+For subsequent experiments on Qwen3-1.7B, see the [operation and steering results](OPS.md).
 
 ## Honest notes
 
