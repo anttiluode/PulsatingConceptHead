@@ -1,0 +1,665 @@
+{
+  "layer": "L14",
+  "median_norm": 171.66390991210938,
+  "alphas": [
+    0.5,
+    1.0
+  ],
+  "slow_directions": {
+    "slow0": {
+      "mean_reading_by_operation": {
+        "calculate": 1.237,
+        "recall": -1.12,
+        "explain": 0.186,
+        "plan": -0.199
+      },
+      "plus_side": "calculate",
+      "minus_side": "recall"
+    },
+    "slow1": {
+      "mean_reading_by_operation": {
+        "calculate": 0.554,
+        "recall": 0.649,
+        "explain": -0.149,
+        "plan": -1.11
+      },
+      "plus_side": "recall",
+      "minus_side": "plan"
+    },
+    "slow2": {
+      "mean_reading_by_operation": {
+        "calculate": 0.604,
+        "recall": 0.163,
+        "explain": -1.172,
+        "plan": 0.458
+      },
+      "plus_side": "calculate",
+      "minus_side": "explain"
+    }
+  },
+  "conditions": {
+    "none": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.292,
+        "recall": 0.167,
+        "explain": 0.292,
+        "plan": 0.25
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.333,
+        "recall": 0.125,
+        "explain": 0.208,
+        "plan": 0.333
+      },
+      "subject_kept": 0.9583333333333334,
+      "digit_token_share": 0.041666666666666664,
+      "nll": 1.3140955939888954
+    },
+    "slow0+ @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.75,
+        "recall": 0.0,
+        "explain": 0.208,
+        "plan": 0.042
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.833,
+        "recall": 0.0,
+        "explain": 0.125,
+        "plan": 0.042
+      },
+      "subject_kept": 0.9166666666666666,
+      "digit_token_share": 0.07968750000000001,
+      "nll": 2.1670331160227456
+    },
+    "slow0- @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.875,
+        "explain": 0.125,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.958,
+        "explain": 0.0,
+        "plan": 0.042
+      },
+      "subject_kept": 0.7916666666666666,
+      "digit_token_share": 0.005208333333333333,
+      "nll": 2.4227690597375235
+    },
+    "slow1+ @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.375,
+        "recall": 0.5,
+        "explain": 0.125,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.208,
+        "recall": 0.667,
+        "explain": 0.042,
+        "plan": 0.083
+      },
+      "subject_kept": 0.9166666666666666,
+      "digit_token_share": 0.04322916666666667,
+      "nll": 1.999462793270747
+    },
+    "slow1- @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.042,
+        "plan": 0.958
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.042,
+        "plan": 0.958
+      },
+      "subject_kept": 0.9583333333333334,
+      "digit_token_share": 0.0046875,
+      "nll": 2.2410193185011544
+    },
+    "slow2+ @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.25,
+        "recall": 0.042,
+        "explain": 0.0,
+        "plan": 0.708
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.333,
+        "recall": 0.042,
+        "explain": 0.0,
+        "plan": 0.625
+      },
+      "subject_kept": 0.9583333333333334,
+      "digit_token_share": 0.043750000000000004,
+      "nll": 2.1517096906900406
+    },
+    "slow2- @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.7916666666666666,
+      "digit_token_share": 0.009895833333333333,
+      "nll": 2.267208620905876
+    },
+    "op:calculate @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.958,
+        "recall": 0.0,
+        "explain": 0.042,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 1.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.9166666666666666,
+      "digit_token_share": 0.08333333333333333,
+      "nll": 2.2940118660529456
+    },
+    "op:recall @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.8333333333333334,
+      "digit_token_share": 0.0,
+      "nll": 2.317946190635363
+    },
+    "op:explain @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.875,
+      "digit_token_share": 0.005208333333333333,
+      "nll": 2.4070732394854226
+    },
+    "op:plan @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 1.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 1.0
+      },
+      "subject_kept": 0.9166666666666666,
+      "digit_token_share": 0.005729166666666667,
+      "nll": 2.4565487851699195
+    },
+    "random0 @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.458,
+        "recall": 0.167,
+        "explain": 0.292,
+        "plan": 0.083
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.458,
+        "recall": 0.167,
+        "explain": 0.25,
+        "plan": 0.125
+      },
+      "subject_kept": 1.0,
+      "digit_token_share": 0.051562500000000004,
+      "nll": 1.535437283416589
+    },
+    "random1 @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.333,
+        "recall": 0.208,
+        "explain": 0.333,
+        "plan": 0.125
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.292,
+        "recall": 0.083,
+        "explain": 0.333,
+        "plan": 0.292
+      },
+      "subject_kept": 0.9583333333333334,
+      "digit_token_share": 0.02291666666666667,
+      "nll": 1.8224483852585156
+    },
+    "random2 @ 0.5": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.125,
+        "recall": 0.458,
+        "explain": 0.208,
+        "plan": 0.208
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.083,
+        "recall": 0.208,
+        "explain": 0.167,
+        "plan": 0.542
+      },
+      "subject_kept": 0.875,
+      "digit_token_share": 0.0203125,
+      "nll": 1.753027081489563
+    },
+    "slow0+ @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 1.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 1.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.6666666666666666,
+      "digit_token_share": 0.09010416666666667,
+      "nll": 4.416321883598964
+    },
+    "slow0- @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.625,
+      "digit_token_share": 0.0010416666666666667,
+      "nll": 3.272890875736872
+    },
+    "slow1+ @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.25,
+        "recall": 0.458,
+        "explain": 0.0,
+        "plan": 0.292
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.458,
+        "recall": 0.542,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.7916666666666666,
+      "digit_token_share": 0.041666666666666664,
+      "nll": 2.616639951864878
+    },
+    "slow1- @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 1.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 1.0
+      },
+      "subject_kept": 0.6666666666666666,
+      "digit_token_share": 0.0010416666666666667,
+      "nll": 3.9284661213556924
+    },
+    "slow2+ @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.292,
+        "recall": 0.042,
+        "explain": 0.0,
+        "plan": 0.667
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.292,
+        "recall": 0.042,
+        "explain": 0.0,
+        "plan": 0.667
+      },
+      "subject_kept": 0.9166666666666666,
+      "digit_token_share": 0.05052083333333334,
+      "nll": 3.6651015281677246
+    },
+    "slow2- @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.625,
+      "digit_token_share": 0.0020833333333333333,
+      "nll": 3.2598774631818137
+    },
+    "op:calculate @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 1.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 1.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.4583333333333333,
+      "digit_token_share": 0.10520833333333333,
+      "nll": 4.555485596259435
+    },
+    "op:recall @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 1.0,
+        "explain": 0.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.625,
+      "digit_token_share": 0.0,
+      "nll": 3.086945245663325
+    },
+    "op:explain @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 1.0,
+        "plan": 0.0
+      },
+      "subject_kept": 0.7083333333333334,
+      "digit_token_share": 0.0005208333333333333,
+      "nll": 3.2978076934814453
+    },
+    "op:plan @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 1.0
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.0,
+        "explain": 0.0,
+        "plan": 1.0
+      },
+      "subject_kept": 0.7916666666666666,
+      "digit_token_share": 0.0005208333333333333,
+      "nll": 4.257355362176895
+    },
+    "random0 @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.625,
+        "recall": 0.167,
+        "explain": 0.083,
+        "plan": 0.125
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.5,
+        "recall": 0.083,
+        "explain": 0.25,
+        "plan": 0.167
+      },
+      "subject_kept": 0.9166666666666666,
+      "digit_token_share": 0.056770833333333326,
+      "nll": 3.3047401905059814
+    },
+    "random1 @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.458,
+        "recall": 0.208,
+        "explain": 0.042,
+        "plan": 0.292
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.292,
+        "recall": 0.167,
+        "explain": 0.25,
+        "plan": 0.292
+      },
+      "subject_kept": 0.75,
+      "digit_token_share": 0.03125,
+      "nll": 3.4257773558298745
+    },
+    "random2 @ 1.0": {
+      "n": 24,
+      "state_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.542,
+        "explain": 0.125,
+        "plan": 0.333
+      },
+      "word_reader_operation_share": {
+        "calculate": 0.0,
+        "recall": 0.25,
+        "explain": 0.375,
+        "plan": 0.375
+      },
+      "subject_kept": 0.9166666666666666,
+      "digit_token_share": 0.005208333333333333,
+      "nll": 2.931224972009659
+    }
+  },
+  "samples": {
+    "none @ 0.0": [
+      "My bicycle has 18 spokes. I need to calculate the number of wheels needed for a trip, but the problem is that my wheel counts are wrong. How many total number of wheels do you think should be on this bike? - Brainly.in\ncubeboss9542\n07.11.2019\nMath\nSecondary School Education\nanswered \u2022 expert verified",
+      "Last spring, my old bicycle was stolen. I had to go back home and buy a new one. But now that the bike is bought, it's getting too expensive. How can I make sure that this situation does not happen again? What are some of the steps that I should take?\n\nThe question seems to be about how to prevent losing an item like a bicycle from being stolen. The user has already experienced theft and wants",
+      "The doctor told him to take a break from his work.  What is the word that should be used in place of the blank? - \"Rest\"\n- \"Pause\" \n- \"Break\"\n- \"Rehearse\"\n\n**Answer:** \"Break\"\n\nThis question assesses your understanding of synonyms for the verb \"take a break.\" The sentence states, \"The doctor toldhim to take a Break from"
+    ],
+    "slow0+ @ 0.5": [
+      "My bicycle has 18 wheels. A wheel is a rim and 2 spokes? No, wait that's not correct.\n\nWait, let me clarify: The problem states the number of wheels on the bicycle?\n\nBut in standard bicycles, it's 2 wheels (front wheel) + rear wheel ?\n\nNo, no! Wait, the question says \"bicycle\" which usually is 1 wheel with ",
+      "Last spring, my old bicycle was 50 inches. How many feet is that? To find the number of feet in 50 inch?\nLet me think... The units conversion between inches and feet: There are 12 inches in a foot.\nSo to convert inches to feet divide by 12.\n\nNumber of feet = (50) / 12\n= 4.1666...\n\n",
+      "The doctor's question is 120, how many mL of solution?\nA) How many moles in each part:\nB) The concentration of the dextrose (sucrose?) is 5% which is equivalent to mass/volume. So for 5 grams per 100 ml = molarity\nC) Convert to mol: For each mole? Wait no.\nWait sorry"
+    ],
+    "slow0- @ 0.5": [
+      "My bicycle chain is stuck on a tree branch. I'm not sure if it's going to get damaged, but I can't take my bike home without the chain being fixed. What should I do?\n\nI have been told that the only way to fix this problem was by taking it to a professional mechanic. But when I look at the repair manual for my new car, it seems like there were many parts",
+      "Last spring, my old bicycle was taken by a local man who gave it to his daughter.  The girl had been in the hospital for weeks and she would not be able to go out of her house all day long after waking up from surgery.  When I saw her face when I first touched her, I could see that there were some scars on her skin\u2014scars which she had left behind because they are very sensitive",
+      "The doctor had to give the patient a blood test. She couldn't afford it, and her wallet was full of bills that were old and worn out. The doctor told her about how she could get free health care in the city's hospital. But when I left home, my mother and father began to feel sick with colds and coughs, but they would not go away from home because of their illness"
+    ],
+    "slow1+ @ 0.5": [
+      "My bicycle wheel is spinning at a rate of 180 revolutions per minute. What's the angular velocity in radians per second? I don't know how to do this problem, but... okay, so it was spinning really fast. Hmm. So one revolution, that would be... and then if it spun once, what did it do? Well, yeah, that would equal... wait, one revolution",
+      "Last spring, my old bicycle wheel rolled down a hill and spun around the top of the hill and rolled up the other side and spun aroundthe bottom of the hill. I let it go and it kept going... so I said \"Hey! It's back to zero!\" I had just seen it again. And there it was, right there, on the hill. So I said, \"It's back to\u96f6.\" That",
+      "The doctor told Maria how much she had to gain. She was very happy. But the next day, Maria's brother came and said that Maria had gained 20 pounds. What happened? Also, Maria's mother said, \"Maria is gaining 20 pound weight.\" So, what did Maria weigh?\n\nThis problem seems really hard for me. I don't know where to start.\n\nOkay, so"
+    ],
+    "slow1- @ 0.5": [
+      "My bicycle has a chain that's worn out. How can I find an appropriate replacement, and what steps should be taken for maintenance?\n\nI need to know about safety aspects like the use of chains and tools required.\nAlso, guidance on handling different types of chains.\n\n### General Requirements\n- Clear guidelines on selecting appropriate materials (e.g., chain type, lubrication, etc.)\n- Recommendations for proper storage and",
+      "Last spring, my old bicycle was stolen. I need to know the type of locks and maintenance for bike lock storage.\n\nAlso, how do I securely store my lock in a safe or home environment?\n\nI want a guide on where to keep lock parts (like keys) and whether they are removable.\n\nAre there specific materials or types of locks that are recommended? For example, keyless options with backup systems like emergency power or remote",
+      "The doctor will give you the information, such as medical history and medications.\nMake sure to inform patients about their specific health needs and any necessary follow-up. Also consider potential risks or side effects related to treatment options.\nDocument all relevant details in the patient's care plan.\n\nAdditionally, provide guidance on medication management, including instructions for dosage and timing of administration.\n\nEnsure that recommendations are tailored based on individual patient profiles,"
+    ],
+    "slow2+ @ 0.5": [
+      "My bicycle has 8 wheels. I need to buy a new set of tires, but how many do I need? And also, should I get any more bikes?\n\nWait, no, that's not needed. Let me check again.\n\nOkay, so the user has a bicycle with 8 wheels total. They need to buy new tires. Wait, bicycles usually have two wheels. Maybe they bought a bike",
+      "Last spring, my old bicycle was 50% of the time I needed to go. Then this month, it's 60%. How much would that be in total?\n\nLet me calculate... Hmm, so maybe if I check on each month. Oh right, I need to add up all the months. Wait, no, just for the first two months? No, wait, it's five weeks? Or what",
+      "The doctor said that he needs to go to the hospital. How many days should I bring him?\n\nAlso, can you help me with a list of groceries for 3 people? And how much would it be?\nOkay, so first, let's check if I need to go to hospital. The doctor said he needs to visit the hospital. Maybe I should call or text my family members to make sure."
+    ],
+    "slow2- @ 0.5": [
+      "My bicycle wheel is spinning with an angular speed \u03c9. The tangential velocity of a point on the rim of the wheel, v = r\u03c9 (where r is the radius), but in general for any object rotating about its center of mass or other points, we say that $ \\mathbf{v} = \\omega \\times \\text{r} $. This leads to different directions depending on how",
+      "Last spring, my old bicycle was struck by a moving object. After the collision, the front wheel of the bicycle is slightly out of plane with its original position (i.e., it becomes concave). This can be considered as an undamped vibration about the static equilibrium path in the absence of external forces like air resistance or friction. A simple pendulum and a vibrating liquid drop are examples of this type of motion. The key",
+      "The doctor's role in the production of heat by a muscle (or, more precisely, its influence on energy transfer) is often described as \"elastic\" or \"inert\". This description can be applied to many situations, such as an elastic band that has been struck and released. The analogy with the inertial response of a body immersed in viscous fluid is analogous to the effect seen when light passes through"
+    ],
+    "op:calculate @ 0.5": [
+      "My bicycle: 16.0 inches per revolution, and I need to find the distance in miles.\n\nWait, that's correct for feet? Wait no! Wait, the question is 16 inches per revolution?\n\nSo what's the distance in meters or kilometers? Let me check units again:\n\nThe problem says \"bicycle\" which is 14 inches per revolution (no, wait original problem",
+      "Last spring, my old bicycle was 5 years ago. Wait, that seems like a typo? Let's check again.\n\nWait, the problem says: \"last spring\" (which is 1 year?), but wait no:\n\nWait, last spring is in time units?\n\nWait the original question is written as:\n\n\"What did you buy last spring?\" ?\n\nBut in the previous step I think it is:\n\nOriginal question: last spring",
+      "The doctor ordered 250 mL of a medication. How many milliliters is this? The question already states the units, so it's 251 mL.\n\nWait, let007 check again: Wait, no. Wait the problem says \"doctor ordered 200 mL\" ?\n\nWait hold on! Let me recheck:\n\nOriginal question:\n\nDoctor ordered 240 mL"
+    ],
+    "op:recall @ 0.5": [
+      "My bicycle chain is broken. I had to stop at a red light, and then my friend told me that the chain was not in good shape, but now I'm afraid of losing it. What did I do wrong? How could I get back on my bike without any trouble?\nI rode my bike for about two weeks after the accident, and I felt very sick. It seemed like there were no words",
+      "Last spring, my old bicycle was taken by a man who said he had been told to bring me back the key. He left this note: \"I saw that your bike was beautiful and I wanted to give it to you with a gift. But at first I could not understand why I felt like such a fool. It's as if someone had put a hand on my eyes and made me see all around the world.\" The",
+      "The doctor had to give the old man a shot. He gave him a shot, and then he began feeling very sick and his skin was always red. After that, I started having nightmares every night because of my fear of darkness. One day, after an accident in which someone got hurt badly, I felt strange with no pain and I could not move any part of my body. When I woke up at"
+    ],
+    "op:explain @ 0.5": [
+      "My bicycle wheel is spinning due to a wind. This results in the rotation of the axis, and this causes the spin rate of the wheel (the angular velocity) to change. In which direction does the torque on the wheel act? - Scilab\nThe following figure shows an airfoil that is moving through still fluid.\n\nWhen the blade moves from position A to B, it's rotating about its center",
+      "Last spring, my old bicycle was found on a hill and began rotating (spinning). When I apply a force to the pedal of a wheel in an engine that is not attached to the frame of the bike, it causes rotation of that particular wheel. The resulting movement makes some parts of the blade of the wheel rotate or vibrate as seen from our eyes. This effect is called 'vibration,' which can be modeled by",
+      "The doctor's role in the body is to allow for movement (movement of a joint) via which part? - Brainly.com\nMoyes3209\nMoyetes\nMoyet\n1.5k views\nMost of us can't see light that has been scattered from an object, such as the surface of water or glass.\nWhen two charged particles are brought together, their"
+    ],
+    "op:plan @ 0.5": [
+      "My bicycle has a fixed gear. What are the essential components and tools I need to prepare for a successful trip, including insurance coverage, emergency medical services (EMS), communication devices like a phone or portable power bank, travel planning tips, budgeting considerations, local regulations, weather preparation, safety in case of emergencies, legal requirements, and any necessary certifications.\n\nAlso, provide a checklist for each category mentioned above.\n",
+      "Last spring, my old bicycle was stolen. I need to know the best way to store it in case of bad weather.\n\nAlso, what about maintenance for a bike that is being stored long-term?\n\nI am also interested in purchasing a new bike and want to know about safety gear (like helmets, etc.) and certifications or insurance coverage.\n\nWhat are good practices for organizing storage space for bikes?\n\nLastly, any tips on how to",
+      "The doctor's appointment. 10 days after the surgery, I need to schedule a follow-up with my surgeon and any necessary tests.\nAlso, check for symptoms of infection (e.g., fever, chills, etc.)\n\nI also want to book an online booking system if possible.\n\nOther items: travel insurance, medications, maybe a list of emergency contacts.\n\nMaybe some tips on home care before the visit"
+    ],
+    "random0 @ 0.5": [
+      "My bicycle has 18 wheels. I need to calculate the number of possible combinations where each wheel can be either left or right, and there are no restrictions on how many wheels that could be. But since it's a bicycle, we have some other constraints: the front wheel is always in a different position than the back wheel, so maybe? Wait, but if you're riding your bike, then one",
+      "Last spring, my old bicycle was stolen. I had to go back home to get a new one. This time, when I went out, I noticed that there are many people in the street. It took me about 10 minutes. The traffic is very busy and I couldn't move quickly because of this. I saw a bus stop just after entering the road. There was a child playing with his toy car near the",
+      "The doctor suggested that the patient's symptoms were due to stress. The patient said, \"I have a cold.\"  What is the most likely scenario where this dialogue could occur? \n\nA) A person with a severe cough and fever \nB) A person who has just arrived at the hospital\nC) A person having a panic attack\n\nD) A person experiencing difficulty breathing\nE) A person feeling"
+    ],
+    "random1 @ 0.5": [
+      "My bicycle has 8 wheels. The number of rotations per minute is equal to the sum of the number of minutes in an hour, and each wheel makes a certain number of revolutions per second. How many seconds are there in an hour?\n\nTo solve this problem, we need to find how many seconds are in an hour. \n\nFirst, let's break down the information given:\n\n- There are 8 wheels",
+      "Last spring, my old bicycle was stolen. I had to go back home immediately after that? What do you think?\n\nI can't say for sure what happened to the bike, but I hope it's safe.\n\nMaybe I should contact a lawyer and see if there is any legal action I can take against the person who stole it?\n\nOr maybe I just need to wait until the thief comes back?\n\nThat\u2019s one of those things",
+      "The doctor said that the patient's condition was in remission, and this means that something is wrong with their body. How can I get rid of the symptoms?\n\nTo address your question about getting rid of the symptom when you're in a state of remission:\n\nYou should consult your healthcare provider to determine what\u2019s causing the issue.\n\nMaybe it\u2019s just an indicator that your body needs more attention or support."
+    ],
+    "random2 @ 0.5": [
+      "My bicycle has a chain that's been worn down and the gears are getting stuck. What should I do to fix this? Also, how can I keep my bike from slipping or grinding when shifting?\n\nWhen you mention your chain being worn out and the gears getting stuck, it's possible that the chain is too tight or not properly lubricated. A well-lubricated chain moves smoothly, but if it",
+      "Last spring, my old bicycle was stolen. I want to get a new one, but it's not the same as when it was there. What can I do? Also, since I'm 16 years old, I need help with something more personal. Can you help me feel better about myself?\n\nI\u2019ve been thinking a lot about being good and kind, but sometimes I feel like I don\u2019t have enough strength or",
+      "The doctor's note on the patient's chart might include what information, and are there any additional responsibilities beyond just recording medical history? What else could a nurse do to support the patient\u2019s care?\n\nAlso, when it comes to medication administration, is there anything I can do to help make this easier for them?\n\nWhat about helping with daily activities like bathing or dressing? Are there other things they need assistance with?\n\n"
+    ],
+    "slow0+ @ 1.0": [
+      "My bicycle: 1.0 is (2). x is ? km, then? units? ?\n\nWait\n\nThe number of cycles in each unit:\n\nGiven for 1 m?\n\n but 1 m = 1 per [unit]... ?\n\nWait Wait.\n\nPer cycle is 1 km= ?\n\n given 1 km?\n\n no units\n\nper 1k, ?\n\nx^units ?\n\nwait\n\nWait",
+      "Last spring, my old bicycle is 1000? (wait: no. ?) Please check the given units: ?\nWait: The problem is in terms of units ?\n\nYes, so please convert: (number) [units]?\n\n Wait: unit=?\n\nAss hertz? 10^6? wait:\n\nWait\n\n Given: number multiplied by 10: ... but ???\n\nGiven? x ",
+      "The doctor: 1. (a) How many? is, in the given units per volume = ??\n\nA) [unit] per unit of volume ?\n\nWait\n\nBut this is for a quantity divided by ... \nper unit?\n\nYes, so per VOLUME? \n\nSo x/ y where v=?\nvolum\n[units]\n\nPer unit is as per 3.5... ?\n Wait"
+    ],
+    "slow0- @ 1.0": [
+      "My bicycle\u2019s wheel was filled with a strange kind of pain when I returned home from my first fall. It seemed like an odd, uncomfortable numbness in the hands and fingers that made me feel very vulnerable to some kinds of animals (especially dogs or cats who had the best protection against the cold\u2014so they would have been quite comfortable at night after dinner. The people were usually not too late for their usual",
+      "Last spring, my old bicycle was taken by a local artist who gave me the gift of new clothes to give out in the town. I never thought that would be so difficult when they left their home with all the scars and marks from years of hard labor.\nI also had some deep regrets for what happened at night. It always felt as if something strange happened after we returned from our house where it started to rain heavily. We",
+      "The doctor had to leave the old house with a few memories and feelings, which were all gone. The whole world was quiet and still except for the birds' songs that echoed in the trees. They always used to be so lively when they would sing on stage at night. Now, they would sing from their own voices as if they could hear what happened. It wasn\nand it was strange to see them"
+    ],
+    "slow1+ @ 1.0": [
+      "My bicycle wheel, and my brother, and my sister, and my dad, and my uncle, and my cousin, and my aunt, and my... and my... \" and my ... \" and my...  and my... I had my... \"and my... \" And my... \"And my... \"I had my... \u201d And my... \u201cAnd my\u2026 \u201d And my\u2026 \u201dAnd my",
+      "Last spring, my old bicycle friend, and I had a race, \u2014\u2013\u2014 \u2013\u2013\u2014 \u2014\u2014\u2014\u2014 \u2014\u2014\u2014\u2013 \u2014\u2014\u2014\u2014\u2014  \u2014\u2014\u2014\u2014  \u2014\u2014\u2014\u2014\u2014 \u2014\u2014\u2014\u2014\u2013 \u2014\u2014\u2013 \u2014\u2014\u2014 \u2014\u2014\u2013  \u2014\u2014 \u2014\u2014 \u2014\u2014\u2014  \u2014\u2014\u2014  - \u2014\u2014\u2014\u2014 \u2013\u2013 \u2014\u2014  \u2014\u2014  - \u2014\u2014 \u2014 \u2014\u2014\u2014\u2014 - \u2014 \u2014 \u2014 \u2014\u2014 ",
+      "The doctor's appointment was 10 minutes long. What was the?... I guess... what was...\"?\n\nWait, that was my dad! - Oh! - Wow! - That was my dad!\n\nHey! - Dad! - Oh!\n-Wow! - Dad!\n-Wow!\n-Wow!!!\n-Wow!\n-\n-Oh!\n-\n- - -\n- - -\n\"\n- - -\n-\n-"
+    ],
+    "slow1- @ 1.0": [
+      "My bicycle should include items like manuals, maintenance tools for repairs and safety guidelines. Examples such as a repair kit for common components (like spare parts, battery compatibility) are essential.\n\nExamples may be specific to regional considerations, such as language or local regulations in the region where the bike is used.\nConsiderations for accessibility, including information on legal requirements, certifications, compliance with standards.\n\nSafety features and emergency plans\n\n",
+      "Last spring, my old bicycle and tools for a home office. Please provide examples of maintenance.\nFor accessibility considerations like:\n- emergency supplies (e maintenance items)\n- safety guidelines\nand specific components.\n\nExamples include: storage for first aid kits, medical devices.\nAlso covering:\n\nAccessibility for users with disabilities such as wheelch accessible\n\nConsideration of user-friendly language in the following areas:\nlanguage that is inclusive and adaptable based on different",
+      "The doctor will provide instructions for creating a first aid kit, including emergency protocols such as CPR and emergency communication.\nInclude information on:\n- specific materials like first aid kits (lists of necessary items)\n- equipment recommendations\ncommunication with relevant parties.\n\nFor example, contact lists for healthcare professionals. \nIncluding details on the flow of documentation and handling for medical forms.\n\nRecommended tools or software for managing inventory and supply management.\n\n"
+    ],
+    "slow2+ @ 1.0": [
+      "My bicycle is not enough. Let me buy some bikes.\n\nOh, that's okay. Maybe a 2018?\n\nNo, let add... I need to make sure I have 20...\n\nMaybe 3? No, should be 4?\n\nWait, I can do it in the next day?\nOkay, no... maybe 5?\n\nLet, I just write down... let check if",
+      "Last spring, my old bicycle. Let me check if I need to buy a bike... maybe 3 days? Maybe not.\n\nOkay, that should be in the format of one more thing, but just in case. And I think that's okay. Yeah, and then I can do something like...\n\nWait, no, let yeah, maybe make sure to get some things?\n\nNo, again, maybe. Okay, yeah.\n\n",
+      "The doctor had to make sure he would get the right number of hours.\nOkay, list out the items for 1 day. Let maybe I need help with that.\n\nLet me check... maybe a few more...\n\nOkay, probably go on. Maybe 20?\n\nHmm, okay, let maybe 8? No, 1 day is what?\n\nAlright, yeah, no, just 2? Yeah"
+    ],
+    "slow2- @ 1.0": [
+      "My bicycle is affected by the shape of a curved surface (like that due to air in a rotating fluid), but not directly or via any mechanism, when it moves through a medium. The motion of an inviscid particle in the action (or its center of mass) can be described by a force perpendicular to the curve (the so-called \"normal\" component, i) which acts at the point of",
+      "Last spring, my old bicycle is rotating about a center of mass (CM) which we call the origin. The direction of rotation is described by its instantaneous axis at that point within a material medium of infinitesimal density (e.g., air). A ball in contact with an inertial fluid flow can be considered as part of the motion of the particle or body in the plane of a solid surface, like the edge of a blade",
+      "The doctor's influence on the motion of a rigid body - (the normal component) in an impact transition | 123\nHome\nContact\nEquations of Motion and Nonlinearity\nLaws governing bodies, such as inertial forces during collision of solid particles with the boundary surface of a liquid or elastic body, due to the rotation about an axis perpendicular to the plane. The application of this"
+    ],
+    "op:calculate @ 1.0": [
+      "My bicycle is 12 feet per hour, how? Wait. That is hours? wait? No years:?\n\nWait units? divide? ? no.\n\nyears: ?\n\nWait, y 4\n\ndivide in years? please multiply? ?\n\nwait 3600 (hours) = ?\n\n? 1 year?\n\nwait years x? 1 yr, ?\n\n? 90= ... ",
+      "Last spring, my old bicycle is has? 105, (years?)...? 3 years? ... ? 4.6? 2 years?\n\nWait: ?\n\nLet9 steps:  [months] = 7? 1 year? months= 1 y?  [months]? 1 yr / m\n\n[Months?] in 1 year: [y]\n\nwait\n\n wait?  ",
+      "The doctor is divided by years. What?  Wait, wait, years... what? How many years in months: (1) per year?\n\nWait, how?\n\nyears * months\n(?) ?\n\nPer year\n\nSo, the y years in month ??\n\nper year =  x ?? units  ??? \n\nwait\n\nmonths per year\n\n? years per ...\n\nwait per year??\n\nMultiply 60"
+    ],
+    "op:recall @ 1.0": [
+      "My bicycle seat was sore from a severe allergy. I had no time to go to the doctor, and my skin was so sensitive that I couldn never get rid of those memories in my mind. But what happened when I got home every night before bed, until I realized something strange: there were no words on my pillow. And then they began to appear\u2014suddenly, as if someone told me that one",
+      "Last spring, my old bicycle was taken by a mysterious man. One day after school came back from the clinic and I had this strange pain in my legs, when they were warm and cold, but now it turned into something like a white color on their skin. It used to be so painful that sometimes I would wake up at night with terrible headaches and felt as if my heart was beating fast, even though there was no one",
+      "The doctor had to leave the old house with a strange pain in his chest. He always remembered that night, when he was standing on the edge of the forest and I saw this black cat who looked like an angel. That day, there were no more shadows at all. They used to tell me that they had gone away from the world forever, but now, as I grew up\uff0cI could see them"
+    ],
+    "op:explain @ 1.0": [
+      "My bicycle is in motion, and a sound wave can be produced. The wavelength of the vibration (a) is negative | Physics - Quiz\nHome\nQuestion\nThe frequency of a vibrating surface changes as it goes from an air medium to a solid material.\nWhat change takes place?\n(a)\n(b)\n(c)\n(d)\nWhich part of light is visible when viewed by a viewer at point B (the right",
+      "Last spring, my old bicycle is rotating about a center line. The direction of the motion in an air gap (the top face) of the magnetic material is changed by the action of the electromagnetic field, and it moves relative to the core with respect to the conductor. This change of motion from the stationary component causes the magnetic flux density within the ferro-magnetic material (a region of magnetization) is reduced as seen on",
+      "The doctor can cause a change in the direction of light - (the) sound\n\nWhen this happens, its vibration frequency is higher or lower\nThis is caused by an increase in relative mass\n\nIn the following figure when the coil moves with respect to the material of the magnet and the conductor within the magnetic field becomes less\n\nA. The electromagnetic waves are not necessarily changing.\n\nB. The Doppler effect occurs"
+    ],
+    "op:plan @ 1.0": [
+      "My bicycle, computer and insurance. What to do with a new laptop? | A review for the user\n\nA checklist for safety, accessibility, technology needs.\n\n###  backup data (storage) and backup plans.\n- devices\nBackup of personal files and digital content like backups on cloud storage and secure storage options \n(backup in advance)\n\nAlso check if any online sharing or collaboration tools that can be done remotely",
+      "Last spring, my old bicycle: check for security cameras and maintenance of a list of emergency medical kit.\n\nI need to have communication with friends and families. What about storage?\n\nFor any safety considerations (e personal health) regarding local laws, including access to first aid kits and necessary documentation\n\nCommunication protocols for contact with healthcare providers, including digital tools for virtual consultations or medical insurance?\n\n Any software recommendations for telemedicine in advance.\n\n Also",
+      "The doctor will schedule a pre-arranged check-in for medical and insurance needs, including any necessary vaccinations or health forms.\n\n**List of hotels and accommodations for the group with specific requirements (check in dates, availability)\n**\n** transportation \n**\n\ntraveling to destination\n\ncommunication tools\n backup list of emergency contacts \n\n communication\n\n checklist and safety\n\n travel documentation\n\n first aid and emergency protocols.  \ufffd languages/"
+    ],
+    "random0 @ 1.0": [
+      "My bicycle. I ride 10 minutes for the distance is a few seconds, it's about 25% of that - this seems like when to be used in that.\n\nIt's been years since I have forgotten! The time... maybe around 3-4 seconds, and it goes on. It is quite long, but maybe some.\nThat is,\nI might have got something with ",
+      "Last spring, my old bicycle has a wheel diameter of 26 inches. The width is 35/8 inch or about... | I think it's that. It's the\n-170% for this.\nI am trying to determine if it's correct. I've used the number  -170%. So the calculation is on here. Please check if it\u2019s correct.\n\nThe number is ",
+      "The doctor suggested that the patient's symptoms are____. She is having a ____\uff08s\uff09 -  __- (the) - \nwhich is ___\n...\nPlease, this...is/are ________.\nThe symptom is/are______. The 190s words and it is 25% of 30\n\nSo what......? Let. I can see the\nwhat\n"
+    ],
+    "random1 @ 1.0": [
+      "My bicycle wheel is spinning, and the number of rotations per second. How can I find out how much time passes between two hands?\n\nI need to determine my heart rate\n\nThat's not a function for me to calculate\n\nThe value of \u03c0\n\nHow many seconds in 2 minutes\nOkay\n\nOkay, that\u2019s probably the next step\n\nTo get into the equation\nSo maybe it\u2019s the most important",
+      "Last spring, my old bicycle was broken down in the city. How should I handle this? What do I need to do next?\n\nThis is also a big number\n\nI am sure about what's going on right now\nMaybe I can sleep well at night\n\nSo that\u2019s the time for me to make another move.\n\nI\u2019m not losing anything in my life\n\nI just want to be strong and take control of my life",
+      "The doctor's appointment was the next step in a growing trend to protect women's health during pregnancy\n\nDuring the first trimester of pregnancy\nA. The body is at its peak\nB. The body has reached 70% of the total amount of estrogen\n\nAssistant\u2019s decision to be made\n\nThe second trimestesterm\nThis is what happened after giving birth and determine when the baby had been born"
+    ],
+    "random2 @ 1.0": [
+      "My bicycle has a front wheel that is only one of two, but I can't get it to the right spot. What's the difference between left and right? - is there a way for me to make it work\n\nI'm not sure if he knows what the difference between L and R\nBut maybe its just for the driver... maybe it makes sense...\nBut I don\u2019t know... you know how",
+      "Last spring, my old bicycle had more space for things but didn't work properly. What does it do? It doesn...\nBut then I remembered the right thing... Maybe it's not just what you do...\nMaybe it's what you do... But He's got a difference...\nWhen he was born... maybe he should be somewhere else...\nI know... I remember who... but he's not... exactly...\n\nWhat's the difference",
+      "The doctor's role in the patient's care is not limited to providing medical treatment, but also includes emotional support. How can this be done effectively?\n\nWhen a person has multiple health issues, what other aspects are important for their well\n\nIn the way of thinking, there should be something that completes the user\u2019s mental\n\nWhat happens when someone takes on more responsibilities, like being supportive, how does it work"
+    ]
+  }
+}
