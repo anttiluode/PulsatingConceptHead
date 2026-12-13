@@ -1,0 +1,552 @@
+{
+ "config": {
+  "created": "2026-12-13T07:33:13",
+  "bank": 3050,
+  "tree_nodes": 4452,
+  "tree_depth": 8,
+  "branch": 4,
+  "headline": {
+   "theta": 1.0,
+   "margin": 0.25,
+   "keep": 0.5,
+   "blur": "box"
+  },
+  "riddles": 100,
+  "stream_positions": 400,
+  "stream_tokens": 2004
+ },
+ "qwen": {
+  "riddles_right": 83,
+  "riddles": 100
+ },
+ "layers": {
+  "L7": {
+   "lens_top1_agrees_with_final": 0.078,
+   "box": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.04,
+     "lockpick_top5": 0.3,
+     "locked": 0.98,
+     "mean_reads": 32.7,
+     "mean_pulses": 1.6,
+     "greedy_top1": 0.04,
+     "greedy_reads": 23.8,
+     "random_same_reads_top1": 0.02
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.055,
+     "lockpick_top5": 0.14,
+     "locked": 0.515,
+     "mean_reads": 100.2,
+     "mean_pulses": 16.38,
+     "greedy_top1": 0.085,
+     "greedy_reads": 23.1,
+     "random_same_reads_top1": 0.048
+    },
+    "T2_spearman_pulses_vs_entropy": -0.173,
+    "T2_spearman_ticks_vs_entropy": -0.165,
+    "T2_auc_pulses_flag_qwen_wrong": 0.442,
+    "riddle_lock_is_answer": 0.0,
+    "riddle_truth_is_answer": 0.02,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.0,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.521,
+      "pulse_rate_when_word_stays": 0.537,
+      "share_of_tokens_where_word_changes": 0.966
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.001,
+      "reads_per_token": 6.2,
+      "pulse_rate_when_word_changes": 0.715,
+      "pulse_rate_when_word_stays": 0.806,
+      "share_of_tokens_where_word_changes": 0.966
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.003,
+      "reads_per_token": 12.3,
+      "pulse_rate_when_word_changes": 0.737,
+      "pulse_rate_when_word_stays": 0.731,
+      "share_of_tokens_where_word_changes": 0.966
+     }
+    },
+    "GN": {
+     "focus_true_word": {
+      "n": 100,
+      "share_pulsing": 1.0,
+      "share_settled": 0.0,
+      "share_cycling_without_beats": 0.0,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 2.05,
+      "share_flat_curve": 0.0
+     },
+     "focus_riddle_answer": {
+      "n": 100,
+      "share_pulsing": 0.94,
+      "share_settled": 0.05,
+      "share_cycling_without_beats": 0.01,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 3.08,
+      "share_flat_curve": 0.0
+     },
+     "focus_random_word": {
+      "n": 100,
+      "share_pulsing": 0.46,
+      "share_settled": 0.46,
+      "share_cycling_without_beats": 0.09,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 1.65,
+      "share_flat_curve": 0.0
+     }
+    }
+   },
+   "soft": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.11,
+     "lockpick_top5": 0.25,
+     "locked": 0.86,
+     "mean_reads": 52.6,
+     "mean_pulses": 5.76,
+     "greedy_top1": 0.12,
+     "greedy_reads": 24.6,
+     "random_same_reads_top1": 0.0
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.028,
+     "lockpick_top5": 0.108,
+     "locked": 0.492,
+     "mean_reads": 103.9,
+     "mean_pulses": 17.18,
+     "greedy_top1": 0.045,
+     "greedy_reads": 23.2,
+     "random_same_reads_top1": 0.035
+    },
+    "T2_spearman_pulses_vs_entropy": -0.198,
+    "T2_spearman_ticks_vs_entropy": -0.193,
+    "T2_auc_pulses_flag_qwen_wrong": 0.484,
+    "riddle_lock_is_answer": 0.01,
+    "riddle_truth_is_answer": 0.02,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.0,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.524,
+      "pulse_rate_when_word_stays": 0.537,
+      "share_of_tokens_where_word_changes": 0.966
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.004,
+      "reads_per_token": 6.2,
+      "pulse_rate_when_word_changes": 0.729,
+      "pulse_rate_when_word_stays": 0.761,
+      "share_of_tokens_where_word_changes": 0.966
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.004,
+      "reads_per_token": 12.4,
+      "pulse_rate_when_word_changes": 0.746,
+      "pulse_rate_when_word_stays": 0.731,
+      "share_of_tokens_where_word_changes": 0.966
+     }
+    }
+   }
+  },
+  "L14": {
+   "lens_top1_agrees_with_final": 0.089,
+   "box": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.0,
+     "lockpick_top5": 0.02,
+     "locked": 0.18,
+     "mean_reads": 150.6,
+     "mean_pulses": 27.23,
+     "greedy_top1": 0.09,
+     "greedy_reads": 24.0,
+     "random_same_reads_top1": 0.02
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.04,
+     "lockpick_top5": 0.135,
+     "locked": 0.482,
+     "mean_reads": 105.0,
+     "mean_pulses": 17.46,
+     "greedy_top1": 0.065,
+     "greedy_reads": 23.0,
+     "random_same_reads_top1": 0.028
+    },
+    "T2_spearman_pulses_vs_entropy": -0.226,
+    "T2_spearman_ticks_vs_entropy": -0.24,
+    "T2_auc_pulses_flag_qwen_wrong": 0.464,
+    "riddle_lock_is_answer": 0.0,
+    "riddle_truth_is_answer": 0.02,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.003,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.515,
+      "pulse_rate_when_word_stays": 0.525,
+      "share_of_tokens_where_word_changes": 0.969
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.002,
+      "reads_per_token": 6.2,
+      "pulse_rate_when_word_changes": 0.731,
+      "pulse_rate_when_word_stays": 0.754,
+      "share_of_tokens_where_word_changes": 0.969
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.007,
+      "reads_per_token": 12.6,
+      "pulse_rate_when_word_changes": 0.751,
+      "pulse_rate_when_word_stays": 0.754,
+      "share_of_tokens_where_word_changes": 0.969
+     }
+    },
+    "GN": {
+     "focus_true_word": {
+      "n": 100,
+      "share_pulsing": 0.85,
+      "share_settled": 0.05,
+      "share_cycling_without_beats": 0.13,
+      "median_period_when_pulsing": 60.0,
+      "mean_beats_per_600_ticks": 4.16,
+      "share_flat_curve": 0.0
+     },
+     "focus_riddle_answer": {
+      "n": 100,
+      "share_pulsing": 0.58,
+      "share_settled": 0.24,
+      "share_cycling_without_beats": 0.21,
+      "median_period_when_pulsing": 62.0,
+      "mean_beats_per_600_ticks": 2.32,
+      "share_flat_curve": 0.0
+     },
+     "focus_random_word": {
+      "n": 100,
+      "share_pulsing": 0.14,
+      "share_settled": 0.81,
+      "share_cycling_without_beats": 0.05,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 0.85,
+      "share_flat_curve": 0.0
+     }
+    }
+   },
+   "soft": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.0,
+     "lockpick_top5": 0.02,
+     "locked": 0.19,
+     "mean_reads": 148.9,
+     "mean_pulses": 26.84,
+     "greedy_top1": 0.07,
+     "greedy_reads": 24.6,
+     "random_same_reads_top1": 0.05
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.048,
+     "lockpick_top5": 0.13,
+     "locked": 0.478,
+     "mean_reads": 105.9,
+     "mean_pulses": 17.61,
+     "greedy_top1": 0.062,
+     "greedy_reads": 22.8,
+     "random_same_reads_top1": 0.045
+    },
+    "T2_spearman_pulses_vs_entropy": -0.233,
+    "T2_spearman_ticks_vs_entropy": -0.227,
+    "T2_auc_pulses_flag_qwen_wrong": 0.463,
+    "riddle_lock_is_answer": 0.0,
+    "riddle_truth_is_answer": 0.02,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.002,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.519,
+      "pulse_rate_when_word_stays": 0.607,
+      "share_of_tokens_where_word_changes": 0.969
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.003,
+      "reads_per_token": 6.1,
+      "pulse_rate_when_word_changes": 0.736,
+      "pulse_rate_when_word_stays": 0.787,
+      "share_of_tokens_where_word_changes": 0.969
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.006,
+      "reads_per_token": 12.4,
+      "pulse_rate_when_word_changes": 0.755,
+      "pulse_rate_when_word_stays": 0.738,
+      "share_of_tokens_where_word_changes": 0.969
+     }
+    }
+   }
+  },
+  "L21": {
+   "lens_top1_agrees_with_final": 0.375,
+   "box": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.0,
+     "lockpick_top5": 0.0,
+     "locked": 0.04,
+     "mean_reads": 171.6,
+     "mean_pulses": 31.78,
+     "greedy_top1": 0.07,
+     "greedy_reads": 23.4,
+     "random_same_reads_top1": 0.08
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.05,
+     "lockpick_top5": 0.21,
+     "locked": 0.538,
+     "mean_reads": 96.8,
+     "mean_pulses": 15.64,
+     "greedy_top1": 0.1,
+     "greedy_reads": 23.4,
+     "random_same_reads_top1": 0.018
+    },
+    "T2_spearman_pulses_vs_entropy": -0.334,
+    "T2_spearman_ticks_vs_entropy": -0.333,
+    "T2_auc_pulses_flag_qwen_wrong": 0.488,
+    "riddle_lock_is_answer": 0.0,
+    "riddle_truth_is_answer": 0.66,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.001,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.497,
+      "pulse_rate_when_word_stays": 0.457,
+      "share_of_tokens_where_word_changes": 0.936
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.002,
+      "reads_per_token": 6.2,
+      "pulse_rate_when_word_changes": 0.684,
+      "pulse_rate_when_word_stays": 0.669,
+      "share_of_tokens_where_word_changes": 0.936
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.009,
+      "reads_per_token": 12.5,
+      "pulse_rate_when_word_changes": 0.68,
+      "pulse_rate_when_word_stays": 0.677,
+      "share_of_tokens_where_word_changes": 0.936
+     }
+    },
+    "GN": {
+     "focus_true_word": {
+      "n": 100,
+      "share_pulsing": 0.88,
+      "share_settled": 0.04,
+      "share_cycling_without_beats": 0.11,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 4.23,
+      "share_flat_curve": 0.0
+     },
+     "focus_riddle_answer": {
+      "n": 100,
+      "share_pulsing": 0.8,
+      "share_settled": 0.07,
+      "share_cycling_without_beats": 0.17,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 3.43,
+      "share_flat_curve": 0.0
+     },
+     "focus_random_word": {
+      "n": 100,
+      "share_pulsing": 0.02,
+      "share_settled": 0.91,
+      "share_cycling_without_beats": 0.07,
+      "median_period_when_pulsing": 92.0,
+      "mean_beats_per_600_ticks": 0.14,
+      "share_flat_curve": 0.3
+     }
+    }
+   },
+   "soft": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.01,
+     "lockpick_top5": 0.01,
+     "locked": 0.03,
+     "mean_reads": 172.5,
+     "mean_pulses": 32.02,
+     "greedy_top1": 0.09,
+     "greedy_reads": 24.6,
+     "random_same_reads_top1": 0.05
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.05,
+     "lockpick_top5": 0.168,
+     "locked": 0.522,
+     "mean_reads": 99.0,
+     "mean_pulses": 16.1,
+     "greedy_top1": 0.085,
+     "greedy_reads": 23.5,
+     "random_same_reads_top1": 0.035
+    },
+    "T2_spearman_pulses_vs_entropy": -0.306,
+    "T2_spearman_ticks_vs_entropy": -0.307,
+    "T2_auc_pulses_flag_qwen_wrong": 0.482,
+    "riddle_lock_is_answer": 0.01,
+    "riddle_truth_is_answer": 0.66,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.002,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.48,
+      "pulse_rate_when_word_stays": 0.496,
+      "share_of_tokens_where_word_changes": 0.936
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.003,
+      "reads_per_token": 6.2,
+      "pulse_rate_when_word_changes": 0.684,
+      "pulse_rate_when_word_stays": 0.638,
+      "share_of_tokens_where_word_changes": 0.936
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.006,
+      "reads_per_token": 12.4,
+      "pulse_rate_when_word_changes": 0.691,
+      "pulse_rate_when_word_stays": 0.748,
+      "share_of_tokens_where_word_changes": 0.936
+     }
+    }
+   }
+  },
+  "final": {
+   "lens_top1_agrees_with_final": 1.0,
+   "box": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.02,
+     "lockpick_top5": 0.05,
+     "locked": 0.09,
+     "mean_reads": 163.6,
+     "mean_pulses": 30.07,
+     "greedy_top1": 0.18,
+     "greedy_reads": 23.7,
+     "random_same_reads_top1": 0.03
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.078,
+     "lockpick_top5": 0.238,
+     "locked": 0.522,
+     "mean_reads": 98.6,
+     "mean_pulses": 16.05,
+     "greedy_top1": 0.118,
+     "greedy_reads": 23.4,
+     "random_same_reads_top1": 0.045
+    },
+    "T2_spearman_pulses_vs_entropy": -0.353,
+    "T2_spearman_ticks_vs_entropy": -0.369,
+    "T2_auc_pulses_flag_qwen_wrong": 0.45,
+    "riddle_lock_is_answer": 0.03,
+    "riddle_truth_is_answer": 0.91,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.001,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.513,
+      "pulse_rate_when_word_stays": 0.444,
+      "share_of_tokens_where_word_changes": 0.891
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.008,
+      "reads_per_token": 6.2,
+      "pulse_rate_when_word_changes": 0.715,
+      "pulse_rate_when_word_stays": 0.648,
+      "share_of_tokens_where_word_changes": 0.891
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.016,
+      "reads_per_token": 12.4,
+      "pulse_rate_when_word_changes": 0.692,
+      "pulse_rate_when_word_stays": 0.602,
+      "share_of_tokens_where_word_changes": 0.891
+     }
+    },
+    "GN": {
+     "focus_true_word": {
+      "n": 100,
+      "share_pulsing": 0.64,
+      "share_settled": 0.04,
+      "share_cycling_without_beats": 0.36,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 1.98,
+      "share_flat_curve": 0.0
+     },
+     "focus_riddle_answer": {
+      "n": 100,
+      "share_pulsing": 0.66,
+      "share_settled": 0.04,
+      "share_cycling_without_beats": 0.34,
+      "median_period_when_pulsing": 56.0,
+      "mean_beats_per_600_ticks": 2.07,
+      "share_flat_curve": 0.0
+     },
+     "focus_random_word": {
+      "n": 100,
+      "share_pulsing": 0.06,
+      "share_settled": 0.91,
+      "share_cycling_without_beats": 0.04,
+      "median_period_when_pulsing": 42.5,
+      "mean_beats_per_600_ticks": 0.39,
+      "share_flat_curve": 0.48
+     }
+    }
+   },
+   "soft": {
+    "T1_find_riddles": {
+     "lockpick_top1": 0.01,
+     "lockpick_top5": 0.05,
+     "locked": 0.09,
+     "mean_reads": 163.4,
+     "mean_pulses": 30.05,
+     "greedy_top1": 0.15,
+     "greedy_reads": 24.2,
+     "random_same_reads_top1": 0.02
+    },
+    "T1_find_stream": {
+     "lockpick_top1": 0.052,
+     "lockpick_top5": 0.19,
+     "locked": 0.492,
+     "mean_reads": 103.2,
+     "mean_pulses": 17.03,
+     "greedy_top1": 0.085,
+     "greedy_reads": 23.5,
+     "random_same_reads_top1": 0.028
+    },
+    "T2_spearman_pulses_vs_entropy": -0.303,
+    "T2_spearman_ticks_vs_entropy": -0.318,
+    "T2_auc_pulses_flag_qwen_wrong": 0.449,
+    "riddle_lock_is_answer": 0.01,
+    "riddle_truth_is_answer": 0.91,
+    "T4_tracking": {
+     "1_ticks_per_token": {
+      "on_true_word": 0.001,
+      "reads_per_token": 3.1,
+      "pulse_rate_when_word_changes": 0.519,
+      "pulse_rate_when_word_stays": 0.472,
+      "share_of_tokens_where_word_changes": 0.891
+     },
+     "2_ticks_per_token": {
+      "on_true_word": 0.007,
+      "reads_per_token": 6.2,
+      "pulse_rate_when_word_changes": 0.706,
+      "pulse_rate_when_word_stays": 0.699,
+      "share_of_tokens_where_word_changes": 0.891
+     },
+     "4_ticks_per_token": {
+      "on_true_word": 0.01,
+      "reads_per_token": 12.5,
+      "pulse_rate_when_word_changes": 0.73,
+      "pulse_rate_when_word_stays": 0.722,
+      "share_of_tokens_where_word_changes": 0.891
+     }
+    }
+   }
+  }
+ }
+}
