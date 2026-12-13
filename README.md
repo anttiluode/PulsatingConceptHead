@@ -2,7 +2,7 @@
 
 **A lockpick over Qwen's residual stream, with the original ecg.json loop listening.**
 
-![The live scope on a tiny random model (wiring check, not a result)](scope_tiny_model.png)
+![pic](pic.png)
 
 *The live scope, here on a tiny random Qwen used only to check the wiring. The words are
 meaningless; the real run is Qwen3-1.7B on the 3060.*
