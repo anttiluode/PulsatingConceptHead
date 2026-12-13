@@ -78,3 +78,35 @@ The text is re-read by **unsteered** Qwen. Readers trained on the harvest give t
 **What would count:** a slow direction moves the state reader *and* the word reader toward the operation its side favoured in the harvest, clearly beyond the random directions at the same alpha, while the subject is kept and NLL rises less than under random pushes. If `op:` means steer and slow directions don't, the slow directions were echoes, not handles. Function and task vectors already steer tasks in other work; what's new here is finding the handle by persistence alone.
 
 Tests: `python3.13 -m pytest -q test_ops.py` (synthetic planted-operation fixture plus a tiny-model run; says nothing about real Qwen).
+
+## Steering result (13 December, `runs/steer/summary.md`)
+
+At block 14, strength 0.5, re-read by unsteered Qwen (24 texts per condition, baseline mixed: calculate 29%, recall 17%, explain 29%, plan 25%):
+
+- slow0 toward its calculate side → 75% calculate (words alone 83%); toward its recall side → 88% recall.
+- slow1 toward its plan side → 96% plan; slow2 toward its explain side → 100% explain.
+- Random directions of the same size: no consistent shift (at most 46% to any one operation).
+- Operation means (supervised) steer slightly more cleanly (96–100%) at a similar cost.
+- Cost: unsteered surprise rises from 1.31 to 2.0–2.4 nats (random 1.5–1.8). At strength 1.0, subjects start breaking (62–79% kept). slow1's recall side and slow2's calculate side are weaker and mixed.
+
+Directions found only by persistence are handles, nearly as good as directions found with labels.
+
+## Fifth step · the frame loop (`frame_loop.py`)
+
+```powershell
+python3.13 frame_loop.py       # GPU, ~10 min -> runs\loop\summary.md
+```
+
+A head reads slow direction 0 after block 14 at every new token and writes back only what is needed. 200 new tokens from the same 12 plain openings, two seeds, aiming at calculate (+ side) and at recall (− side). The prompt is never pushed.
+
+| controller | push |
+|---|---|
+| none | 0 |
+| constant | 0.5 × median norm, every token |
+| thermostat | 0.5 × gap to target in reading SDs, clipped to 0..0.5; nothing at or past target |
+| same budget | constant push at the thermostat's own average strength |
+| coupler | the archived ecg.json Homeostatic Coupler, unchanged; input = progress toward target × 4 (like four pixels), push = 0.5 × clip(output, 0, 1); pulses = its regime flips |
+
+Read by unsteered Qwen: goal share in the first and second half, subject kept, NLL, mean push spent, and the head's own gap to target over time.
+
+**What would count:** the thermostat keeps the goal share in the *second* half about as high as constant push, at lower NLL and lower spend, *and* beats same budget. Beating same budget is the point: it shows **when** the head pushes matters, not just how much. The coupler is exploratory; it was built to maximize variance, not to hold a target, so pulsing while holding the frame would be a bonus, not the expectation.
