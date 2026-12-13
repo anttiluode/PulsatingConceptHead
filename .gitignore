@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 runs/harvest.npz
 runs/frames/
+runs/harvest_ops.npz

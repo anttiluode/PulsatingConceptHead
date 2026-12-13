@@ -4,6 +4,10 @@
 
 ![pic](pic.png)
 
+## Third exam · what Qwen is doing versus what it is about
+
+`python3.13 harvest_ops.py` (GPU, ~15 min) writes 96 non-looping passages crossing 6 subjects × 4 operations × 2 wordings, and saves the raw residual stream. `python3.13 ops_exam.py` (CPU) asks whether Qwen carries the operation (calculate, recall, explain, plan) on a subject and wording it never saw, where its recognition errors go, and which directions in the stream stay slow without being told any labels. [Protocol and decision rules](OPS.md).
+
 ## Second exam · can four readings follow a story?
 
 Run `python3.13 frame_exam.py` with the existing `runs/harvest.npz`. Open `runs/frames/L21.html` to replay the scanner alongside fast and slow readings. [Protocol, controls and interpretation](FRAME.md) cover the story switch, co-activation tree and stricter test of the original loop.
